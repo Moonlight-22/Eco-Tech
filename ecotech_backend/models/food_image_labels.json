@@ -1,0 +1,402 @@
+[
+  {
+    "food_name": "Apple",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Avocado",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Balachaung Kyaw",
+    "category": "Other"
+  },
+  {
+    "food_name": "Banana",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Beef",
+    "category": "Meat"
+  },
+  {
+    "food_name": "Beef Curry",
+    "category": "Meat"
+  },
+  {
+    "food_name": "Bread",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Broccoli",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Burger",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Butter",
+    "category": "Dairy"
+  },
+  {
+    "food_name": "Cabbage",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Carrot",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Cheese",
+    "category": "Dairy"
+  },
+  {
+    "food_name": "Chicken",
+    "category": "Meat"
+  },
+  {
+    "food_name": "Chicken Curry",
+    "category": "Meat"
+  },
+  {
+    "food_name": "Chocolate",
+    "category": "Other"
+  },
+  {
+    "food_name": "Coconut",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Corn",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Crab",
+    "category": "Seafood"
+  },
+  {
+    "food_name": "Cucumber",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Curry",
+    "category": "Other"
+  },
+  {
+    "food_name": "Dan Bauk",
+    "category": "Other"
+  },
+  {
+    "food_name": "Duck",
+    "category": "Meat"
+  },
+  {
+    "food_name": "E Kya Kway",
+    "category": "Other"
+  },
+  {
+    "food_name": "Eggs",
+    "category": "Meat"
+  },
+  {
+    "food_name": "Fish Curry",
+    "category": "Seafood"
+  },
+  {
+    "food_name": "Fries",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Grape",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Guava",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Gyin Thoke",
+    "category": "Other"
+  },
+  {
+    "food_name": "Halawa",
+    "category": "Other"
+  },
+  {
+    "food_name": "Htamane",
+    "category": "Other"
+  },
+  {
+    "food_name": "Htamin Kyaw",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Htamin Thoke",
+    "category": "Other"
+  },
+  {
+    "food_name": "Htawbat Htamin",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Htoe Mont",
+    "category": "Other"
+  },
+  {
+    "food_name": "Khauk Swe Thoke",
+    "category": "Other"
+  },
+  {
+    "food_name": "Khayan Thi Hnut",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Kyar San",
+    "category": "Other"
+  },
+  {
+    "food_name": "Kyar Zan Hin",
+    "category": "Other"
+  },
+  {
+    "food_name": "Kyar Zan Thoke",
+    "category": "Other"
+  },
+  {
+    "food_name": "Kyauk Kyaw",
+    "category": "Other"
+  },
+  {
+    "food_name": "Kyay Oh",
+    "category": "Other"
+  },
+  {
+    "food_name": "Lamb",
+    "category": "Meat"
+  },
+  {
+    "food_name": "Laphet Thokel",
+    "category": "Other"
+  },
+  {
+    "food_name": "Let Thoke Sone",
+    "category": "Other"
+  },
+  {
+    "food_name": "Lettuce",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Mala Hin",
+    "category": "Other"
+  },
+  {
+    "food_name": "Mango",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Mee Shay",
+    "category": "Other"
+  },
+  {
+    "food_name": "Milk",
+    "category": "Dairy"
+  },
+  {
+    "food_name": "Mohinga",
+    "category": "Other"
+  },
+  {
+    "food_name": "Mont Kywe The",
+    "category": "Other"
+  },
+  {
+    "food_name": "Mont Let Saung",
+    "category": "Other"
+  },
+  {
+    "food_name": "Mont Lin Ma Yar",
+    "category": "Other"
+  },
+  {
+    "food_name": "Mont Lone Yay Paw",
+    "category": "Other"
+  },
+  {
+    "food_name": "Mont Pyar Thalet",
+    "category": "Other"
+  },
+  {
+    "food_name": "Mushroom",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Nan Gyi Thoke",
+    "category": "Other"
+  },
+  {
+    "food_name": "Nga Baung Htoke",
+    "category": "Seafood"
+  },
+  {
+    "food_name": "Nga Pi Yay",
+    "category": "Other"
+  },
+  {
+    "food_name": "Nga Shwe Chauk Kyaw",
+    "category": "Seafood"
+  },
+  {
+    "food_name": "Noodles",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Ohn No Khao Swe",
+    "category": "Other"
+  },
+  {
+    "food_name": "Onion",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Orange",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Palata",
+    "category": "Other"
+  },
+  {
+    "food_name": "Papaya",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Pasta",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Pe Pyote",
+    "category": "Other"
+  },
+  {
+    "food_name": "Pineapple",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Pizza",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Pone Yay Gyi",
+    "category": "Other"
+  },
+  {
+    "food_name": "Pork",
+    "category": "Meat"
+  },
+  {
+    "food_name": "Pork Curry",
+    "category": "Meat"
+  },
+  {
+    "food_name": "Potato",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Prawn Curry",
+    "category": "Seafood"
+  },
+  {
+    "food_name": "Rice",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Salad",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Salmon",
+    "category": "Seafood"
+  },
+  {
+    "food_name": "Samosa Thoke",
+    "category": "Other"
+  },
+  {
+    "food_name": "Sanwin Makin",
+    "category": "Other"
+  },
+  {
+    "food_name": "Sausage",
+    "category": "Meat"
+  },
+  {
+    "food_name": "Shan Noodles",
+    "category": "Other"
+  },
+  {
+    "food_name": "Shrimp",
+    "category": "Seafood"
+  },
+  {
+    "food_name": "Shwe Yin Aye",
+    "category": "Other"
+  },
+  {
+    "food_name": "Si Htamin",
+    "category": "Grains"
+  },
+  {
+    "food_name": "Spinach",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Squid",
+    "category": "Seafood"
+  },
+  {
+    "food_name": "Strawberry",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Thagu Pyin",
+    "category": "Other"
+  },
+  {
+    "food_name": "Tofu",
+    "category": "Other"
+  },
+  {
+    "food_name": "Tofu Kyaw",
+    "category": "Other"
+  },
+  {
+    "food_name": "Tofu Nway",
+    "category": "Other"
+  },
+  {
+    "food_name": "Tofu Thoke",
+    "category": "Other"
+  },
+  {
+    "food_name": "Tomato",
+    "category": "Vegetables"
+  },
+  {
+    "food_name": "Tuna",
+    "category": "Seafood"
+  },
+  {
+    "food_name": "Watermelon",
+    "category": "Fruit"
+  },
+  {
+    "food_name": "Wet Thar Dote Htoe",
+    "category": "Meat"
+  },
+  {
+    "food_name": "Yogurt",
+    "category": "Dairy"
+  }
+]

@@ -1,0 +1,3001 @@
+food_name,category,calories_per_100g,carbon_footprint_kgCO2e
+organic Pone Yay Gyi 0,Other,94,0.728
+whole Banana 1,Fruit,95,0.749
+organic Beef Curry 2,Meat,205,9.753
+lean Cheese 3,Dairy,370,8.847
+lean Htoe Mont 4,Other,287,0.648
+lean Kyar San 5,Other,197,0.547
+full fat Rice 6,Grains,142,2.914
+smoked Carrot 7,Vegetables,37,0.355
+organic Carrot 8,Vegetables,36,0.252
+steamed Cucumber 9,Vegetables,15,0.409
+cooked Dan Bauk 10,Other,186,1.403
+cooked Milk 11,Dairy,39,1.367
+steamed Cabbage 12,Vegetables,23,0.331
+lean Mont Pyar Thalet 13,Other,314,0.716
+wild Orange 14,Fruit,41,0.456
+wild Pone Yay Gyi 15,Other,106,0.758
+roasted Tuna 16,Seafood,123,5.286
+organic Nga Shwe Chauk Kyaw 0,Seafood,258,1.737
+lean Htamin Kyaw 1,Grains,198,0.952
+low fat Pone Yay Gyi 2,Other,112,0.859
+full fat Htawbat Htamin 3,Grains,165,1.016
+raw Potato 4,Vegetables,72,0.265
+farm Mont Kywe The 5,Other,266,0.443
+raw E Kya Kway 6,Other,357,0.634
+smoked Duck 7,Meat,301,6.039
+smoked Prawn Curry 8,Seafood,140,2.914
+raw Sanwin Makin 9,Other,297,0.839
+cooked Pork 10,Meat,242,13.228
+whole Eggs 11,Meat,161,5.361
+steamed Nan Gyi Thoke 12,Other,191,0.667
+cooked Htamane 13,Other,259,0.613
+roasted Bread 14,Grains,283,1.18
+full fat Prawn Curry 15,Seafood,121,3.169
+smoked Eggs 16,Meat,152,4.711
+farm Kyar Zan Thoke 0,Other,213,0.832
+whole Si Htamin 1,Grains,200,0.843
+smoked Khayan Thi Hnut 2,Vegetables,99,0.602
+whole Squid 3,Seafood,89,3.458
+farm Halawa 4,Other,353,0.64
+frozen Lettuce 5,Vegetables,13,0.703
+lean Tomato 6,Vegetables,16,1.612
+organic Milk 7,Dairy,45,1.464
+cooked Si Htamin 8,Grains,216,0.851
+cooked Shwe Yin Aye 9,Other,135,0.506
+raw Htamin Thoke 10,Other,228,0.82
+low fat Wet Thar Dote Htoe 11,Meat,296,6.511
+roasted Mohinga 12,Other,104,0.78
+frozen Pork Curry 13,Meat,195,4.449
+fresh Carrot 14,Vegetables,42,0.268
+fresh Banana 15,Fruit,78,0.737
+organic Orange 16,Fruit,53,0.572
+cooked Salad 0,Vegetables,32,0.641
+cooked Apple 1,Fruit,46,0.47
+steamed Mont Lone Yay Paw 2,Other,258,0.557
+lean Ohn No Khao Swe 3,Other,263,0.745
+raw Onion 4,Vegetables,39,0.458
+roasted Burger 5,Grains,309,3.705
+raw Fries 6,Grains,333,1.344
+lean Butter 7,Dairy,651,11.16
+raw Pork 8,Meat,219,11.821
+frozen Salad 9,Vegetables,38,0.685
+fresh Yogurt 10,Dairy,62,1.829
+organic Bread 11,Grains,299,1.253
+raw Tofu 12,Other,76,0.885
+farm Mohinga 13,Other,87,0.761
+smoked Chocolate 14,Other,616,5.57
+raw Papaya 15,Fruit,46,0.655
+cooked Kyauk Kyaw 16,Other,126,0.398
+smoked Crab 0,Seafood,89,8.234
+cooked Bazun Hnut 1,Seafood,130,2.314
+steamed Burger 2,Grains,293,4.087
+whole Fish Curry 3,Seafood,121,2.508
+organic Shrimp 4,Seafood,102,3.21
+raw Mango 5,Fruit,53,1.041
+steamed Strawberry 6,Fruit,33,0.943
+roasted Kyar San 7,Other,205,0.605
+lean Grape 8,Fruit,73,0.648
+raw Grape 9,Fruit,61,0.741
+grilled Dan Bauk 10,Other,237,1.409
+frozen Bread 11,Grains,275,1.128
+organic Yogurt 12,Dairy,60,1.804
+farm Beef 13,Meat,239,22.343
+grilled Strawberry 14,Fruit,30,0.878
+low fat Beef Curry 15,Meat,188,14.322
+cooked Balachaung Kyaw 16,Other,239,1.352
+farm Guava 0,Fruit,71,0.705
+smoked Pork 1,Meat,214,10.114
+whole Pe Pyote 2,Other,149,0.521
+grilled Kyar Zan Hin 3,Other,173,0.738
+cooked Grape 4,Fruit,69,0.813
+organic Burger 5,Grains,307,3.961
+fresh Corn 6,Grains,82,0.511
+whole Grape 7,Fruit,74,0.714
+cooked Nan Gyi Thoke 8,Other,188,0.581
+farm Tofu Thoke 9,Other,125,0.652
+steamed Mushroom 10,Vegetables,22,0.972
+smoked Corn 11,Grains,83,0.704
+farm Corn 12,Grains,82,0.644
+organic Mont Let Saung 13,Other,172,0.512
+steamed Ohn No Khao Swe 14,Other,322,0.819
+wild Mango 15,Fruit,54,1.008
+farm Salmon 16,Seafood,203,4.707
+full fat Broccoli 0,Vegetables,38,0.448
+full fat Bazun Hnut 1,Seafood,139,2.159
+organic Mala Hin 2,Other,164,0.815
+lean Shwe Yin Aye 3,Other,136,0.584
+smoked Cucumber 4,Vegetables,18,0.574
+fresh Banana 5,Fruit,93,0.672
+wild Avocado 6,Fruit,139,1.664
+roasted Cucumber 7,Vegetables,16,0.536
+grilled Prawn Curry 8,Seafood,147,2.538
+whole Grape 9,Fruit,71,0.835
+organic Pizza 10,Grains,274,1.877
+grilled Kyauk Kyaw 11,Other,118,0.477
+raw Eggs 12,Meat,174,4.205
+low fat Corn 13,Grains,84,0.605
+roasted Prawn Curry 14,Seafood,139,3.29
+lean Mont Let Saung 15,Other,173,0.414
+farm Mont Let Saung 16,Other,171,0.463
+low fat Chicken 0,Meat,268,6.92
+raw Mont Let Saung 1,Other,171,0.539
+whole Pe Pyote 2,Other,145,0.533
+roasted Spinach 3,Vegetables,25,0.435
+smoked Mont Kywe The 4,Other,243,0.567
+smoked Guava 5,Fruit,62,0.669
+roasted Htamin Thoke 6,Other,189,0.684
+lean Tofu Nway 7,Other,100,0.894
+whole Bazun Hnut 8,Seafood,157,2.284
+roasted Mont Pyar Thalet 9,Other,300,0.502
+lean Wet Thar Dote Htoe 10,Meat,295,5.339
+whole Squid 11,Seafood,79,3.592
+steamed Shwe Yin Aye 12,Other,166,0.415
+farm Kyar San 13,Other,208,0.527
+raw Mala Hin 14,Other,170,0.898
+low fat Balachaung Kyaw 15,Other,238,1.32
+farm Htawbat Htamin 16,Grains,168,0.873
+full fat Salmon 0,Seafood,237,5.439
+cooked Burger 1,Grains,273,3.988
+whole Dan Bauk 2,Other,229,1.28
+steamed Htoe Mont 3,Other,255,0.661
+steamed Kyay Oh 4,Other,197,1.041
+wild Nan Gyi Thoke 5,Other,247,0.685
+low fat Sausage 6,Meat,334,7.84
+lean Wet Thar Dote Htoe 7,Meat,309,5.466
+cooked Halawa 8,Other,348,0.717
+organic Kyay Oh 9,Other,192,0.804
+grilled Broccoli 10,Vegetables,38,0.333
+lean Lamb 11,Meat,284,33.584
+organic Apple 12,Fruit,51,0.373
+raw Htamane 13,Other,243,0.68
+farm Chocolate 14,Other,590,5.892
+wild Pasta 15,Grains,146,1.442
+fresh Mont Lin Ma Yar 16,Other,272,0.552
+wild Chocolate 0,Other,610,5.671
+low fat Prawn Curry 1,Seafood,139,3.36
+frozen Banana 2,Fruit,82,0.682
+raw Noodles 3,Grains,131,1.607
+low fat Mohinga 4,Other,90,0.79
+steamed Beef 5,Meat,253,31.395
+steamed Thagu Pyin 6,Other,210,0.417
+whole Nan Gyi Thoke 7,Other,244,0.611
+raw Grape 8,Fruit,65,0.687
+full fat Carrot 9,Vegetables,46,0.273
+smoked Kyar San 10,Other,220,0.593
+cooked Nga Baung Htoke 11,Seafood,139,2.362
+roasted Banana 12,Fruit,77,0.828
+full fat Corn 13,Grains,74,0.539
+steamed Pasta 14,Grains,117,1.191
+organic Mont Let Saung 15,Other,183,0.444
+smoked Mala Hin 16,Other,184,0.867
+low fat Htamin Thoke 0,Other,213,0.778
+smoked Sausage 1,Meat,266,6.482
+steamed Tomato 2,Vegetables,19,1.657
+low fat Laphet Thokel 3,Other,227,0.518
+lean Khayan Thi Hnut 4,Vegetables,79,0.665
+steamed Tofu Kyaw 5,Other,196,1.007
+full fat Mont Kywe The 6,Other,216,0.507
+grilled Mont Pyar Thalet 7,Other,252,0.635
+wild Bread 8,Grains,259,1.096
+grilled Shan Noodles 9,Other,198,0.792
+whole Mee Shay 10,Other,206,0.875
+smoked Balachaung Kyaw 11,Other,290,1.401
+frozen Halawa 12,Other,346,0.904
+smoked Thagu Pyin 13,Other,189,0.449
+smoked Cheese 14,Dairy,448,7.629
+steamed Htamane 15,Other,289,0.571
+frozen Noodles 16,Grains,153,1.309
+grilled Apple 0,Fruit,57,0.374
+low fat Khauk Swe Thoke 1,Other,256,0.818
+lean Pork Curry 2,Meat,193,5.44
+cooked Palata 3,Other,323,0.753
+low fat Nga Shwe Chauk Kyaw 4,Seafood,249,2.234
+smoked Cheese 5,Dairy,368,9.152
+roasted Tomato 6,Vegetables,18,1.385
+grilled Fish Curry 7,Seafood,137,2.746
+grilled Broccoli 8,Vegetables,36,0.363
+lean Watermelon 9,Fruit,27,0.439
+low fat Chicken 10,Meat,242,7.624
+lean Shrimp 11,Seafood,91,2.981
+steamed Kyar Zan Thoke 12,Other,229,0.707
+organic Papaya 13,Fruit,47,0.551
+whole Cabbage 14,Vegetables,24,0.433
+smoked Beef 15,Meat,216,22.189
+low fat Coconut 16,Fruit,401,1.266
+frozen Wet Thar Dote Htoe 0,Meat,247,4.829
+frozen Papaya 1,Fruit,43,0.562
+smoked Burger 2,Grains,334,3.469
+raw Curry 3,Other,140,1.546
+fresh Tofu Kyaw 4,Other,161,1.012
+organic Guava 5,Fruit,78,0.508
+raw Si Htamin 6,Grains,206,1.116
+full fat Banana 7,Fruit,90,0.686
+smoked Kyay Oh 8,Other,199,1.076
+steamed Tomato 9,Vegetables,19,1.461
+organic Bazun Hnut 10,Seafood,170,2.208
+smoked Apple 11,Fruit,55,0.345
+cooked Salmon 12,Seafood,181,4.326
+low fat Samosa Thoke 13,Other,267,0.733
+smoked Orange 14,Fruit,50,0.541
+organic Dan Bauk 15,Other,222,1.403
+full fat Kyauk Kyaw 16,Other,125,0.426
+raw Squid 0,Seafood,81,3.56
+farm Lamb 1,Meat,273,33.419
+whole Fries 2,Grains,339,1.246
+farm Mont Kywe The 3,Other,234,0.425
+smoked Tofu Thoke 4,Other,148,0.942
+cooked Nga Pi Yay 5,Other,90,0.832
+farm Corn 6,Grains,84,0.557
+fresh Watermelon 7,Fruit,26,0.592
+steamed Mont Lone Yay Paw 8,Other,295,0.6
+wild Tofu Nway 9,Other,93,0.653
+whole Wet Thar Dote Htoe 10,Meat,278,6.364
+whole Avocado 11,Fruit,184,1.462
+organic Palata 12,Other,297,0.674
+roasted Lettuce 13,Vegetables,13,0.519
+low fat Ohn No Khao Swe 14,Other,300,0.746
+wild Mohinga 15,Other,108,0.652
+grilled Cheese 16,Dairy,372,7.194
+raw Htawbat Htamin 0,Grains,211,1.017
+roasted Rice 1,Grains,144,2.659
+lean Burger 2,Grains,297,3.672
+roasted E Kya Kway 3,Other,314,0.492
+cooked Pineapple 4,Fruit,44,0.641
+frozen Mala Hin 5,Other,151,1.189
+full fat Htamin Thoke 6,Other,184,0.604
+fresh Pe Pyote 7,Other,163,0.419
+frozen Eggs 8,Meat,176,5.084
+frozen Lamb 9,Meat,332,35.753
+smoked Mee Shay 10,Other,205,0.794
+lean Shwe Yin Aye 11,Other,148,0.429
+farm Crab 12,Seafood,100,10.985
+wild Pork 13,Meat,211,13.309
+grilled Kyar San 14,Other,226,0.602
+smoked Rice 15,Grains,139,3.064
+roasted Sanwin Makin 16,Other,309,0.602
+frozen Prawn Curry 0,Seafood,124,3.062
+raw Beef Curry 1,Meat,197,11.145
+low fat Crab 2,Seafood,89,9.532
+raw Halawa 3,Other,302,0.878
+farm Mee Shay 4,Other,230,0.764
+full fat Mont Pyar Thalet 5,Other,318,0.715
+fresh E Kya Kway 6,Other,284,0.712
+wild Broccoli 7,Vegetables,30,0.455
+cooked Yogurt 8,Dairy,66,1.451
+raw Duck 9,Meat,375,6.534
+frozen Salad 10,Vegetables,38,0.544
+low fat Gyin Thoke 11,Other,116,0.416
+wild Broccoli 12,Vegetables,36,0.405
+roasted Potato 13,Vegetables,82,0.331
+fresh Beef Curry 14,Meat,207,10.727
+farm Tofu Kyaw 15,Other,169,0.802
+raw Cheese 16,Dairy,460,9.385
+wild Mee Shay 0,Other,185,0.693
+farm Guava 1,Fruit,58,0.558
+smoked Fries 2,Grains,299,1.167
+cooked Strawberry 3,Fruit,31,0.965
+whole Shrimp 4,Seafood,89,3.131
+steamed Spinach 5,Vegetables,24,0.5
+whole Sanwin Makin 6,Other,285,0.739
+smoked Dan Bauk 7,Other,221,1.391
+farm Htamane 8,Other,262,0.611
+frozen Salad 9,Vegetables,40,0.717
+roasted Guava 10,Fruit,77,0.646
+wild Dan Bauk 11,Other,198,1.44
+organic Mont Lin Ma Yar 12,Other,221,0.617
+smoked Mont Lone Yay Paw 13,Other,298,0.459
+raw Mont Pyar Thalet 14,Other,270,0.616
+full fat Tofu Kyaw 15,Other,193,0.738
+low fat Htamin Thoke 16,Other,200,0.813
+full fat Papaya 0,Fruit,47,0.626
+lean Onion 1,Vegetables,42,0.419
+full fat Tofu Nway 2,Other,107,0.851
+roasted Pork 3,Meat,213,12.612
+smoked Corn 4,Grains,93,0.488
+low fat Cabbage 5,Vegetables,22,0.466
+low fat Lettuce 6,Vegetables,15,0.528
+cooked Kyauk Kyaw 7,Other,134,0.379
+farm Nga Pi Yay 8,Other,84,0.866
+full fat Mont Lin Ma Yar 9,Other,225,0.689
+frozen Eggs 10,Meat,177,4.11
+wild Banana 11,Fruit,94,0.749
+wild Laphet Thokel 12,Other,273,0.473
+fresh Laphet Thokel 13,Other,232,0.425
+roasted Mushroom 14,Vegetables,24,0.905
+wild Spinach 15,Vegetables,24,0.474
+lean Tofu Nway 16,Other,99,0.838
+grilled Htoe Mont 0,Other,304,0.533
+roasted Curry 1,Other,154,1.746
+roasted Guava 2,Fruit,66,0.514
+smoked Pizza 3,Grains,306,1.693
+farm Mango 4,Fruit,61,0.86
+roasted Mushroom 5,Vegetables,25,1.079
+raw Beef Curry 6,Meat,205,13.088
+roasted Kyar San 7,Other,176,0.597
+smoked Ohn No Khao Swe 8,Other,258,0.664
+frozen Kyay Oh 9,Other,204,1.028
+roasted Yogurt 10,Dairy,57,2.089
+grilled Nga Shwe Chauk Kyaw 11,Seafood,217,1.821
+wild Chicken 12,Meat,262,5.773
+roasted Apple 13,Fruit,54,0.475
+full fat Burger 14,Grains,280,4.184
+steamed Kyauk Kyaw 15,Other,109,0.453
+lean Pe Pyote 16,Other,164,0.563
+grilled Orange 0,Fruit,51,0.558
+fresh Khauk Swe Thoke 1,Other,215,0.955
+cooked Beef 2,Meat,231,23.485
+wild Mont Pyar Thalet 3,Other,249,0.484
+lean Kyauk Kyaw 4,Other,123,0.323
+fresh Grape 5,Fruit,61,0.678
+low fat Eggs 6,Meat,135,4.701
+cooked Cabbage 7,Vegetables,26,0.392
+steamed Banana 8,Fruit,77,0.779
+cooked Mont Pyar Thalet 9,Other,273,0.634
+fresh Noodles 10,Grains,159,1.708
+roasted Nan Gyi Thoke 11,Other,194,0.759
+organic Kyay Oh 12,Other,202,0.836
+organic Duck 13,Meat,299,5.773
+cooked Sanwin Makin 14,Other,330,0.667
+cooked Khauk Swe Thoke 15,Other,216,0.802
+organic Shan Noodles 16,Other,207,0.592
+roasted Balachaung Kyaw 0,Other,312,1.225
+raw Apple 1,Fruit,51,0.357
+wild Carrot 2,Vegetables,40,0.29
+grilled Yogurt 3,Dairy,58,1.919
+whole Mushroom 4,Vegetables,23,0.99
+wild Cheese 5,Dairy,352,8.268
+low fat Nga Baung Htoke 6,Seafood,154,1.704
+steamed Fries 7,Grains,355,1.23
+organic Mont Let Saung 8,Other,175,0.575
+raw Wet Thar Dote Htoe 9,Meat,311,6.531
+steamed Papaya 10,Fruit,41,0.505
+lean Nga Pi Yay 11,Other,81,0.993
+grilled Butter 12,Dairy,791,10.417
+smoked Si Htamin 13,Grains,204,1.123
+full fat Htoe Mont 14,Other,296,0.627
+cooked Nga Shwe Chauk Kyaw 15,Seafood,214,2.343
+smoked Tofu Thoke 16,Other,120,0.727
+smoked Si Htamin 0,Grains,225,0.94
+wild Shrimp 1,Seafood,88,3.189
+whole Curry 2,Other,150,1.783
+low fat Cheese 3,Dairy,406,8.079
+grilled Dan Bauk 4,Other,188,1.11
+full fat Lettuce 5,Vegetables,17,0.623
+whole Burger 6,Grains,265,3.665
+organic Tofu Nway 7,Other,93,0.852
+steamed Palata 8,Other,295,0.636
+cooked Wet Thar Dote Htoe 9,Meat,248,5.832
+roasted Papaya 10,Fruit,45,0.597
+smoked Mont Let Saung 11,Other,155,0.479
+fresh Khauk Swe Thoke 12,Other,196,0.736
+full fat Apple 13,Fruit,46,0.361
+organic Lettuce 14,Vegetables,13,0.659
+whole Salmon 15,Seafood,201,5.84
+cooked Nga Pi Yay 16,Other,99,1.122
+raw Salad 0,Vegetables,39,0.49
+frozen Pasta 1,Grains,148,1.603
+raw Mont Lone Yay Paw 2,Other,266,0.542
+smoked Kyar San 3,Other,177,0.485
+whole Lettuce 4,Vegetables,16,0.628
+farm Tofu Thoke 5,Other,134,0.78
+lean Butter 6,Dairy,703,10.562
+raw Milk 7,Dairy,47,1.428
+grilled Banana 8,Fruit,96,0.581
+organic Pone Yay Gyi 9,Other,111,0.702
+grilled Halawa 10,Other,334,0.947
+wild Nga Shwe Chauk Kyaw 11,Seafood,224,1.682
+lean Watermelon 12,Fruit,27,0.431
+roasted Si Htamin 13,Grains,175,1.181
+frozen Khayan Thi Hnut 14,Vegetables,89,0.615
+frozen Sanwin Makin 15,Other,327,0.807
+roasted Nga Shwe Chauk Kyaw 16,Seafood,286,1.859
+grilled Khayan Thi Hnut 0,Vegetables,81,0.496
+roasted Kyay Oh 1,Other,169,0.819
+grilled Fries 2,Grains,313,1.109
+fresh Samosa Thoke 3,Other,225,0.906
+roasted Salad 4,Vegetables,39,0.685
+steamed Let Thoke Sone 5,Other,180,0.591
+full fat Pe Pyote 6,Other,171,0.408
+roasted Mont Lone Yay Paw 7,Other,236,0.521
+whole Nga Pi Yay 8,Other,102,0.98
+low fat Carrot 9,Vegetables,36,0.318
+lean Corn 10,Grains,91,0.718
+cooked Fish Curry 11,Seafood,145,2.364
+raw Papaya 12,Fruit,42,0.561
+fresh Khauk Swe Thoke 13,Other,250,0.847
+grilled Curry 14,Other,123,1.607
+smoked Papaya 15,Fruit,46,0.638
+wild Htamin Thoke 16,Other,179,0.583
+whole Mont Pyar Thalet 0,Other,326,0.554
+low fat Balachaung Kyaw 1,Other,294,1.022
+organic Mee Shay 2,Other,198,0.761
+wild Broccoli 3,Vegetables,30,0.432
+roasted Bazun Hnut 4,Seafood,169,2.093
+raw Mont Let Saung 5,Other,180,0.404
+whole Tomato 6,Vegetables,20,1.311
+frozen Htawbat Htamin 7,Grains,172,1.08
+organic Lamb 8,Meat,276,43.495
+full fat Nga Pi Yay 9,Other,91,1.095
+fresh Fish Curry 10,Seafood,147,2.876
+whole Gyin Thoke 11,Other,124,0.431
+wild Shrimp 12,Seafood,105,3.15
+low fat Tofu 13,Other,75,0.964
+low fat Tofu Nway 14,Other,92,0.782
+full fat Papaya 15,Fruit,46,0.588
+lean Prawn Curry 16,Seafood,123,3.37
+farm Shwe Yin Aye 0,Other,165,0.474
+frozen Mont Lone Yay Paw 1,Other,257,0.456
+cooked Spinach 2,Vegetables,23,0.593
+full fat Squid 3,Seafood,95,4.597
+roasted Burger 4,Grains,293,3.32
+low fat Butter 5,Dairy,791,12.545
+organic Papaya 6,Fruit,46,0.545
+whole Chicken Curry 7,Meat,198,2.928
+wild Banana 8,Fruit,88,0.658
+raw Noodles 9,Grains,120,1.501
+raw Mango 10,Fruit,69,0.855
+grilled Noodles 11,Grains,156,1.704
+grilled Balachaung Kyaw 12,Other,304,1.026
+farm Papaya 13,Fruit,47,0.647
+full fat Pork 14,Meat,257,11.753
+farm Rice 15,Grains,114,2.436
+cooked Lamb 16,Meat,333,40.699
+organic Nan Gyi Thoke 0,Other,238,0.627
+fresh Chicken 1,Meat,220,7.284
+frozen Gyin Thoke 2,Other,104,0.567
+steamed E Kya Kway 3,Other,323,0.632
+lean Mont Lone Yay Paw 4,Other,277,0.458
+steamed Rice 5,Grains,124,2.776
+roasted Shrimp 6,Seafood,104,3.028
+organic Cabbage 7,Vegetables,28,0.407
+cooked Kyauk Kyaw 8,Other,122,0.382
+fresh Shwe Yin Aye 9,Other,156,0.596
+low fat Watermelon 10,Fruit,26,0.558
+lean Cucumber 11,Vegetables,17,0.526
+steamed Htawbat Htamin 12,Grains,203,0.84
+grilled Corn 13,Grains,87,0.675
+wild Salmon 14,Seafood,225,5.324
+frozen Mala Hin 15,Other,177,1.125
+low fat Curry 16,Other,152,1.475
+lean Coconut 0,Fruit,306,1.056
+grilled Corn 1,Grains,97,0.604
+frozen Beef Curry 2,Meat,185,13.216
+smoked Crab 3,Seafood,93,11.123
+grilled Balachaung Kyaw 4,Other,261,1.344
+farm Shan Noodles 5,Other,184,0.683
+grilled Chocolate 6,Other,624,4.992
+grilled E Kya Kway 7,Other,361,0.605
+low fat Milk 8,Dairy,41,1.264
+cooked Shrimp 9,Seafood,93,2.523
+roasted Lettuce 10,Vegetables,14,0.587
+raw Kyar Zan Hin 11,Other,171,0.684
+fresh Samosa Thoke 12,Other,278,0.932
+raw Let Thoke Sone 13,Other,168,0.715
+organic Fries 14,Grains,328,1.155
+full fat Chicken Curry 15,Meat,193,3.024
+whole Noodles 16,Grains,152,1.607
+fresh Kyay Oh 0,Other,160,0.805
+grilled Nga Shwe Chauk Kyaw 1,Seafood,240,2.36
+steamed Pizza 2,Grains,238,1.96
+grilled Mushroom 3,Vegetables,22,0.831
+cooked Pork 4,Meat,232,11.109
+lean Avocado 5,Fruit,182,1.216
+frozen Shrimp 6,Seafood,100,3.496
+smoked Chicken 7,Meat,259,7.463
+steamed Apple 8,Fruit,49,0.467
+lean Palata 9,Other,266,0.799
+whole Samosa Thoke 10,Other,291,0.782
+full fat Cheese 11,Dairy,424,9.675
+roasted Potato 12,Vegetables,73,0.248
+smoked Beef Curry 13,Meat,223,13.687
+low fat Kyar Zan Hin 14,Other,214,0.739
+cooked Cabbage 15,Vegetables,23,0.478
+lean Pork 16,Meat,263,9.726
+steamed Pe Pyote 0,Other,154,0.561
+whole Pe Pyote 1,Other,165,0.417
+raw Tomato 2,Vegetables,21,1.523
+raw Fish Curry 3,Seafood,151,2.823
+whole Salad 4,Vegetables,40,0.634
+frozen Samosa Thoke 5,Other,274,0.75
+cooked Halawa 6,Other,365,0.698
+raw Beef 7,Meat,250,30.977
+cooked Chicken 8,Meat,214,5.974
+farm Lettuce 9,Vegetables,16,0.563
+farm Pork Curry 10,Meat,206,4.158
+roasted Squid 11,Seafood,105,3.639
+smoked Khayan Thi Hnut 12,Vegetables,93,0.502
+whole Nga Shwe Chauk Kyaw 13,Seafood,257,2.065
+roasted Tofu 14,Other,79,1.161
+wild Carrot 15,Vegetables,46,0.245
+organic Noodles 16,Grains,119,1.585
+smoked Mont Lone Yay Paw 0,Other,272,0.553
+steamed Kyar San 1,Other,208,0.6
+cooked Khayan Thi Hnut 2,Vegetables,84,0.71
+lean Mont Lin Ma Yar 3,Other,262,0.644
+frozen Guava 4,Fruit,59,0.494
+raw Kyay Oh 5,Other,179,0.793
+whole Htamin Thoke 6,Other,189,0.761
+wild Htamin Kyaw 7,Grains,210,0.959
+grilled Si Htamin 8,Grains,201,0.842
+frozen Mango 9,Fruit,53,0.882
+organic Duck 10,Meat,292,6.48
+raw Let Thoke Sone 11,Other,166,0.688
+wild Sausage 12,Meat,285,8.249
+lean Potato 13,Vegetables,83,0.3
+frozen Chicken Curry 14,Meat,180,3.232
+organic Pasta 15,Grains,148,1.403
+lean Mango 16,Fruit,62,0.738
+frozen Papaya 0,Fruit,44,0.682
+frozen Tofu Nway 1,Other,94,0.643
+raw Butter 2,Dairy,638,9.964
+full fat Cabbage 3,Vegetables,24,0.327
+steamed Burger 4,Grains,300,3.308
+organic Papaya 5,Fruit,42,0.588
+smoked Pe Pyote 6,Other,176,0.525
+organic Let Thoke Sone 7,Other,160,0.503
+full fat Mushroom 8,Vegetables,25,1.023
+full fat Cabbage 9,Vegetables,22,0.416
+cooked Mohinga 10,Other,86,0.652
+grilled Kyar Zan Hin 11,Other,207,0.705
+steamed Lamb 12,Meat,329,33.381
+grilled Let Thoke Sone 13,Other,162,0.718
+wild Bazun Hnut 14,Seafood,141,2.336
+cooked Chicken Curry 15,Meat,179,3.588
+wild Shwe Yin Aye 16,Other,128,0.466
+raw Eggs 0,Meat,159,5.37
+wild Kyar Zan Thoke 1,Other,211,0.567
+smoked Shwe Yin Aye 2,Other,171,0.557
+steamed Halawa 3,Other,358,0.871
+frozen Sanwin Makin 4,Other,279,0.736
+full fat Gyin Thoke 5,Other,132,0.43
+lean Tofu Kyaw 6,Other,155,1.061
+lean Eggs 7,Meat,133,4.442
+raw Lamb 8,Meat,311,37.602
+steamed Halawa 9,Other,394,0.919
+low fat Bazun Hnut 10,Seafood,130,2.138
+cooked Tuna 11,Seafood,125,4.792
+raw Fish Curry 12,Seafood,132,2.173
+grilled Prawn Curry 13,Seafood,132,3.211
+roasted Kyar Zan Thoke 14,Other,209,0.754
+frozen Let Thoke Sone 15,Other,163,0.539
+smoked Htoe Mont 16,Other,248,0.713
+full fat Guava 0,Fruit,64,0.53
+frozen Mee Shay 1,Other,198,0.752
+smoked Kyar Zan Thoke 2,Other,187,0.721
+raw Beef Curry 3,Meat,224,11.494
+full fat Cucumber 4,Vegetables,17,0.458
+low fat Papaya 5,Fruit,38,0.702
+smoked Balachaung Kyaw 6,Other,301,1.063
+smoked Prawn Curry 7,Seafood,147,3.235
+organic Pork 8,Meat,250,12.417
+fresh Strawberry 9,Fruit,34,0.911
+lean Pone Yay Gyi 10,Other,95,0.772
+frozen Kyar Zan Hin 11,Other,167,0.776
+cooked Rice 12,Grains,149,2.331
+farm Balachaung Kyaw 13,Other,312,1.188
+lean Balachaung Kyaw 14,Other,301,1.098
+roasted Papaya 15,Fruit,37,0.664
+steamed Balachaung Kyaw 16,Other,258,1.315
+farm Pizza 0,Grains,300,1.934
+farm Salmon 1,Seafood,234,6.474
+full fat Laphet Thokel 2,Other,250,0.587
+farm Coconut 3,Fruit,305,1.103
+organic Htamin Thoke 4,Other,226,0.654
+roasted Dan Bauk 5,Other,213,1.197
+wild Pork 6,Meat,242,10.91
+grilled Eggs 7,Meat,139,4.721
+low fat Watermelon 8,Fruit,27,0.547
+steamed Coconut 9,Fruit,373,1.053
+wild Let Thoke Sone 10,Other,187,0.577
+cooked Nan Gyi Thoke 11,Other,209,0.672
+whole Yogurt 12,Dairy,68,1.784
+fresh Strawberry 13,Fruit,30,0.805
+smoked Wet Thar Dote Htoe 14,Meat,318,5.525
+steamed Kyar Zan Thoke 15,Other,171,0.743
+lean Tofu Thoke 16,Other,122,0.678
+whole Tomato 0,Vegetables,17,1.401
+full fat Mee Shay 1,Other,198,0.678
+grilled Coconut 2,Fruit,366,1.065
+frozen Pork 3,Meat,217,13.189
+grilled Htamin Thoke 4,Other,195,0.714
+full fat Shwe Yin Aye 5,Other,152,0.533
+full fat Apple 6,Fruit,48,0.441
+organic Kyauk Kyaw 7,Other,121,0.405
+organic Cabbage 8,Vegetables,28,0.338
+farm Pe Pyote 9,Other,160,0.515
+whole Lamb 10,Meat,279,39.317
+roasted Eggs 11,Meat,141,4.96
+farm Cheese 12,Dairy,403,9.55
+whole Dan Bauk 13,Other,211,1.179
+cooked Fries 14,Grains,308,1.347
+fresh Kyar Zan Thoke 15,Other,194,0.789
+lean Nga Baung Htoke 16,Seafood,164,1.636
+low fat Cucumber 0,Vegetables,14,0.599
+farm Curry 1,Other,139,1.372
+full fat Shrimp 2,Seafood,88,3.17
+roasted Htamin Kyaw 3,Grains,251,0.95
+frozen Spinach 4,Vegetables,26,0.581
+organic Spinach 5,Vegetables,24,0.532
+whole Beef Curry 6,Meat,209,11.269
+cooked Salmon 7,Seafood,201,4.595
+wild Banana 8,Fruit,76,0.566
+frozen Guava 9,Fruit,72,0.611
+raw Prawn Curry 10,Seafood,143,2.697
+whole Cucumber 11,Vegetables,15,0.587
+full fat Kyar Zan Thoke 12,Other,177,0.787
+steamed Kyar San 13,Other,216,0.692
+lean Pasta 14,Grains,119,1.177
+frozen Pizza 15,Grains,274,2.163
+lean Burger 16,Grains,316,3.363
+cooked Orange 0,Fruit,43,0.573
+whole Fries 1,Grains,312,1.099
+steamed Htamin Kyaw 2,Grains,208,1.039
+wild Tofu Nway 3,Other,95,0.737
+roasted Duck 4,Meat,339,5.31
+fresh Avocado 5,Fruit,163,1.555
+farm Bazun Hnut 6,Seafood,135,2.679
+frozen Htoe Mont 7,Other,233,0.563
+roasted Nga Shwe Chauk Kyaw 8,Seafood,241,2.02
+raw Mala Hin 9,Other,165,0.92
+full fat Shrimp 10,Seafood,100,2.689
+smoked Banana 11,Fruit,99,0.6
+farm Htamane 12,Other,243,0.579
+cooked Kyar San 13,Other,202,0.573
+lean Watermelon 14,Fruit,28,0.416
+wild Samosa Thoke 15,Other,250,0.811
+fresh Crab 16,Seafood,90,10.695
+fresh Htamin Thoke 0,Other,222,0.613
+steamed Si Htamin 1,Grains,213,1.024
+lean Mont Lin Ma Yar 2,Other,267,0.56
+lean Bread 3,Grains,300,1.303
+low fat Chicken 4,Meat,275,6.842
+low fat Strawberry 5,Fruit,33,0.794
+cooked Mango 6,Fruit,57,0.822
+cooked Htamane 7,Other,292,0.554
+cooked Cabbage 8,Vegetables,28,0.395
+frozen Kyar Zan Thoke 9,Other,216,0.65
+grilled Tuna 10,Seafood,125,3.682
+low fat Banana 11,Fruit,80,0.633
+steamed Sanwin Makin 12,Other,330,0.643
+grilled Squid 13,Seafood,85,4.112
+frozen Strawberry 14,Fruit,32,1.06
+smoked Carrot 15,Vegetables,44,0.299
+roasted Kyar Zan Thoke 16,Other,214,0.689
+full fat Htamin Kyaw 0,Grains,210,0.856
+frozen Beef Curry 1,Meat,181,13.869
+fresh Nga Shwe Chauk Kyaw 2,Seafood,252,2.271
+wild Salad 3,Vegetables,37,0.663
+whole Ohn No Khao Swe 4,Other,331,0.625
+whole Mee Shay 5,Other,179,0.802
+fresh Mushroom 6,Vegetables,23,1.067
+farm Let Thoke Sone 7,Other,179,0.597
+cooked Rice 8,Grains,132,2.173
+low fat Fish Curry 9,Seafood,131,2.977
+cooked Pasta 10,Grains,143,1.497
+organic Salmon 11,Seafood,234,5.453
+lean Mango 12,Fruit,62,0.811
+smoked Onion 13,Vegetables,44,0.333
+frozen Mohinga 14,Other,102,0.957
+smoked Banana 15,Fruit,94,0.797
+wild Balachaung Kyaw 16,Other,293,0.975
+raw Mohinga 0,Other,96,0.792
+fresh Pone Yay Gyi 1,Other,117,0.666
+roasted Shan Noodles 2,Other,206,0.718
+farm Yogurt 3,Dairy,59,1.471
+farm Apple 4,Fruit,58,0.462
+smoked Shwe Yin Aye 5,Other,130,0.415
+farm Avocado 6,Fruit,162,1.595
+farm Salmon 7,Seafood,230,4.354
+steamed Tuna 8,Seafood,118,5.077
+farm Laphet Thokel 9,Other,218,0.432
+steamed Mango 10,Fruit,66,0.86
+grilled Beef Curry 11,Meat,193,13.151
+low fat Tofu Thoke 12,Other,122,0.879
+fresh Cucumber 13,Vegetables,14,0.446
+grilled Salad 14,Vegetables,36,0.627
+raw Khauk Swe Thoke 15,Other,262,0.744
+smoked Pone Yay Gyi 16,Other,119,0.784
+grilled Orange 0,Fruit,48,0.475
+roasted Shrimp 1,Seafood,102,2.856
+steamed Htawbat Htamin 2,Grains,178,0.809
+organic Salad 3,Vegetables,33,0.571
+roasted Kyauk Kyaw 4,Other,108,0.382
+organic Cabbage 5,Vegetables,22,0.471
+grilled Kyay Oh 6,Other,194,0.757
+whole Cheese 7,Dairy,394,8.694
+raw Chicken Curry 8,Meat,159,2.925
+organic Pe Pyote 9,Other,165,0.557
+fresh Chocolate 10,Other,512,4.776
+low fat Milk 11,Dairy,47,1.511
+steamed Strawberry 12,Fruit,32,0.967
+whole Tofu 13,Other,71,0.907
+organic Duck 14,Meat,303,5.007
+frozen Guava 15,Fruit,74,0.567
+low fat Strawberry 16,Fruit,33,0.934
+frozen Squid 0,Seafood,81,3.687
+grilled Laphet Thokel 1,Other,276,0.476
+frozen Broccoli 2,Vegetables,32,0.45
+steamed Balachaung Kyaw 3,Other,249,1.114
+lean Tofu Thoke 4,Other,139,0.697
+grilled Laphet Thokel 5,Other,234,0.539
+steamed Palata 6,Other,325,0.651
+wild Avocado 7,Fruit,174,1.419
+lean Mont Kywe The 8,Other,257,0.509
+full fat Tofu Kyaw 9,Other,183,1.063
+low fat Htamane 10,Other,256,0.671
+organic Tofu Thoke 11,Other,153,0.895
+roasted Ohn No Khao Swe 12,Other,300,0.737
+smoked Mango 13,Fruit,63,0.977
+organic Spinach 14,Vegetables,23,0.52
+raw Sanwin Makin 15,Other,313,0.819
+raw Tofu Thoke 16,Other,142,0.893
+low fat Cabbage 0,Vegetables,28,0.406
+farm Pone Yay Gyi 1,Other,96,0.886
+roasted Mont Pyar Thalet 2,Other,277,0.635
+steamed Corn 3,Grains,98,0.643
+full fat Mohinga 4,Other,95,0.895
+fresh Butter 5,Dairy,631,9.777
+cooked Nga Baung Htoke 6,Seafood,163,2.15
+frozen Banana 7,Fruit,86,0.69
+steamed Tofu Nway 8,Other,106,0.688
+frozen Noodles 9,Grains,122,1.45
+organic Milk 10,Dairy,46,1.42
+smoked Cucumber 11,Vegetables,15,0.557
+frozen Pork Curry 12,Meat,210,4.195
+low fat Kyar Zan Thoke 13,Other,197,0.579
+full fat Corn 14,Grains,91,0.485
+roasted Carrot 15,Vegetables,36,0.336
+lean Bazun Hnut 16,Seafood,151,2.552
+cooked Broccoli 0,Vegetables,33,0.394
+roasted Mohinga 1,Other,91,0.845
+raw Shan Noodles 2,Other,163,0.732
+frozen Squid 3,Seafood,95,3.822
+lean Mee Shay 4,Other,191,0.881
+steamed Curry 5,Other,123,1.723
+grilled Shrimp 6,Seafood,94,2.949
+roasted Grape 7,Fruit,77,0.708
+grilled Pone Yay Gyi 8,Other,113,0.836
+organic Thagu Pyin 9,Other,191,0.569
+whole Gyin Thoke 10,Other,131,0.541
+farm Guava 11,Fruit,70,0.5
+grilled Pork 12,Meat,214,11.066
+grilled Shrimp 13,Seafood,105,3.013
+steamed Kyar San 14,Other,178,0.572
+frozen Shrimp 15,Seafood,103,3.232
+farm Nga Shwe Chauk Kyaw 16,Seafood,287,2.044
+smoked Palata 0,Other,268,0.648
+steamed Samosa Thoke 1,Other,225,0.755
+frozen Bread 2,Grains,236,1.239
+cooked Htoe Mont 3,Other,282,0.578
+raw Palata 4,Other,319,0.684
+organic Tofu 5,Other,77,1.118
+smoked Banana 6,Fruit,77,0.623
+whole Papaya 7,Fruit,47,0.616
+full fat Htawbat Htamin 8,Grains,190,0.904
+organic Mont Lone Yay Paw 9,Other,242,0.509
+cooked Cabbage 10,Vegetables,27,0.327
+frozen Kyar Zan Thoke 11,Other,203,0.837
+low fat Butter 12,Dairy,788,12.106
+wild Guava 13,Fruit,78,0.588
+wild Cucumber 14,Vegetables,18,0.488
+full fat Chicken 15,Meat,261,6.099
+steamed Bazun Hnut 16,Seafood,159,2.861
+roasted Let Thoke Sone 0,Other,176,0.628
+lean Kyauk Kyaw 1,Other,131,0.449
+grilled Mont Kywe The 2,Other,252,0.519
+grilled Tofu 3,Other,87,0.917
+smoked Mont Lone Yay Paw 4,Other,295,0.503
+wild Tofu Nway 5,Other,88,0.948
+raw Kyauk Kyaw 6,Other,135,0.479
+whole Balachaung Kyaw 7,Other,297,1.024
+low fat Duck 8,Meat,319,4.945
+raw Tofu Nway 9,Other,100,0.825
+roasted Pineapple 10,Fruit,49,0.687
+full fat Pone Yay Gyi 11,Other,123,0.67
+low fat Chicken Curry 12,Meat,168,4.111
+frozen Mushroom 13,Vegetables,25,0.931
+wild Rice 14,Grains,141,2.951
+frozen Htamin Kyaw 15,Grains,229,1.079
+full fat Curry 16,Other,141,1.331
+wild Nan Gyi Thoke 0,Other,201,0.635
+grilled Papaya 1,Fruit,44,0.511
+full fat Palata 2,Other,286,0.751
+fresh Burger 3,Grains,260,3.897
+fresh Dan Bauk 4,Other,186,1.372
+frozen Kyay Oh 5,Other,153,1.065
+low fat Squid 6,Seafood,103,4.611
+whole Guava 7,Fruit,76,0.69
+roasted Cheese 8,Dairy,385,7.08
+farm Mont Let Saung 9,Other,188,0.41
+smoked Khayan Thi Hnut 10,Vegetables,96,0.661
+roasted Nan Gyi Thoke 11,Other,193,0.587
+frozen Apple 12,Fruit,45,0.415
+roasted Pork Curry 13,Meat,216,4.016
+wild Carrot 14,Vegetables,36,0.343
+whole Tofu Thoke 15,Other,139,0.713
+low fat Cheese 16,Dairy,439,7.151
+farm Mushroom 0,Vegetables,21,0.953
+wild Wet Thar Dote Htoe 1,Meat,249,7.183
+organic Duck 2,Meat,340,4.419
+whole Balachaung Kyaw 3,Other,275,1.307
+low fat Khayan Thi Hnut 4,Vegetables,81,0.579
+frozen Tofu Kyaw 5,Other,199,0.751
+whole Yogurt 6,Dairy,63,1.864
+grilled Chocolate 7,Other,622,4.629
+lean Pork 8,Meat,226,10.004
+steamed Pe Pyote 9,Other,165,0.522
+low fat Halawa 10,Other,300,0.911
+lean Guava 11,Fruit,68,0.602
+raw Nga Baung Htoke 12,Seafood,150,1.644
+frozen Mango 13,Fruit,58,0.807
+steamed Pone Yay Gyi 14,Other,96,0.924
+grilled Bread 15,Grains,299,0.938
+raw Mont Kywe The 16,Other,240,0.537
+frozen Si Htamin 0,Grains,227,1.108
+steamed Pasta 1,Grains,114,1.267
+farm Corn 2,Grains,75,0.669
+smoked Nga Pi Yay 3,Other,93,1.0
+raw Kyar San 4,Other,212,0.5
+cooked Prawn Curry 5,Seafood,135,2.733
+organic Tomato 6,Vegetables,18,1.234
+cooked Lamb 7,Meat,279,40.348
+wild Si Htamin 8,Grains,209,1.057
+low fat Tomato 9,Vegetables,18,1.654
+fresh Mango 10,Fruit,55,1.053
+frozen Eggs 11,Meat,160,3.946
+low fat Mont Let Saung 12,Other,189,0.435
+low fat Bread 13,Grains,236,0.885
+grilled E Kya Kway 14,Other,322,0.668
+smoked Kyar Zan Thoke 15,Other,180,0.596
+wild Halawa 16,Other,326,0.924
+farm Htawbat Htamin 0,Grains,163,1.011
+cooked Pineapple 1,Fruit,43,0.759
+roasted Mont Lone Yay Paw 2,Other,227,0.491
+fresh Cabbage 3,Vegetables,25,0.411
+whole Mushroom 4,Vegetables,20,0.841
+roasted Mont Lone Yay Paw 5,Other,277,0.446
+fresh Chicken Curry 6,Meat,155,4.008
+fresh Strawberry 7,Fruit,32,0.858
+whole Lamb 8,Meat,332,44.577
+full fat Pe Pyote 9,Other,180,0.548
+lean Kyar San 10,Other,189,0.58
+grilled Kyar Zan Thoke 11,Other,186,0.582
+organic Mushroom 12,Vegetables,22,1.161
+lean Salmon 13,Seafood,227,6.44
+organic Mohinga 14,Other,111,0.917
+wild Halawa 15,Other,330,0.668
+fresh Dan Bauk 16,Other,202,1.1
+smoked Kyauk Kyaw 0,Other,129,0.359
+steamed Mushroom 1,Vegetables,25,1.199
+lean Halawa 2,Other,374,0.815
+whole Strawberry 3,Fruit,27,0.868
+cooked Orange 4,Fruit,45,0.568
+grilled Bread 5,Grains,225,1.169
+low fat Bazun Hnut 6,Seafood,141,2.205
+raw Mango 7,Fruit,60,0.742
+low fat Duck 8,Meat,315,4.497
+farm Orange 9,Fruit,52,0.483
+frozen Mushroom 10,Vegetables,25,0.834
+cooked Yogurt 11,Dairy,53,2.03
+steamed Salad 12,Vegetables,36,0.584
+lean Beef 13,Meat,234,30.79
+low fat Laphet Thokel 14,Other,275,0.465
+smoked Samosa Thoke 15,Other,239,0.942
+full fat Pork 16,Meat,262,10.123
+whole Butter 0,Dairy,706,10.182
+cooked Chicken 1,Meat,229,7.646
+smoked Samosa Thoke 2,Other,257,0.913
+whole Cheese 3,Dairy,439,7.834
+low fat Mee Shay 4,Other,217,0.709
+whole Lettuce 5,Vegetables,13,0.54
+raw Onion 6,Vegetables,40,0.428
+wild Grape 7,Fruit,79,0.569
+wild Mohinga 8,Other,99,0.879
+organic Strawberry 9,Fruit,32,1.009
+organic Pork 10,Meat,207,13.586
+whole Banana 11,Fruit,81,0.672
+roasted Tofu Kyaw 12,Other,204,0.75
+smoked Thagu Pyin 13,Other,225,0.415
+lean Curry 14,Other,157,1.466
+organic Beef 15,Meat,280,30.557
+organic Broccoli 16,Vegetables,29,0.394
+farm Tofu 0,Other,78,1.129
+frozen Laphet Thokel 1,Other,215,0.537
+grilled Salmon 2,Seafood,190,4.724
+frozen Avocado 3,Fruit,178,1.221
+steamed Gyin Thoke 4,Other,111,0.459
+farm Ohn No Khao Swe 5,Other,305,0.577
+raw Avocado 6,Fruit,143,1.32
+lean Fish Curry 7,Seafood,145,2.802
+raw Pasta 8,Grains,142,1.321
+full fat Beef Curry 9,Meat,199,13.981
+grilled Nga Pi Yay 10,Other,87,0.872
+steamed Potato 11,Vegetables,71,0.347
+smoked Halawa 12,Other,304,0.957
+grilled Fish Curry 13,Seafood,151,3.0
+organic Sausage 14,Meat,278,7.172
+wild Prawn Curry 15,Seafood,141,3.284
+lean Si Htamin 16,Grains,205,1.193
+grilled Chocolate 0,Other,617,5.983
+whole Salmon 1,Seafood,192,5.007
+low fat Bazun Hnut 2,Seafood,144,2.592
+low fat Mee Shay 3,Other,201,0.822
+steamed Duck 4,Meat,382,6.241
+cooked E Kya Kway 5,Other,302,0.598
+fresh Cheese 6,Dairy,370,7.544
+frozen Fish Curry 7,Seafood,119,2.918
+full fat Squid 8,Seafood,82,4.347
+fresh Lettuce 9,Vegetables,13,0.621
+full fat Duck 10,Meat,298,5.558
+organic Cabbage 11,Vegetables,24,0.471
+steamed Laphet Thokel 12,Other,220,0.46
+whole Pork 13,Meat,259,11.697
+frozen Pone Yay Gyi 14,Other,115,0.696
+low fat Htoe Mont 15,Other,302,0.627
+lean Onion 16,Vegetables,42,0.45
+smoked Spinach 0,Vegetables,25,0.459
+low fat Salmon 1,Seafood,177,5.836
+raw Mont Lone Yay Paw 2,Other,287,0.554
+fresh Mont Kywe The 3,Other,226,0.464
+lean Let Thoke Sone 4,Other,188,0.505
+whole E Kya Kway 5,Other,304,0.499
+grilled Cucumber 6,Vegetables,14,0.577
+wild Cheese 7,Dairy,427,8.973
+frozen Broccoli 8,Vegetables,29,0.354
+organic Tofu Thoke 9,Other,134,0.892
+fresh Kyar Zan Thoke 10,Other,173,0.683
+whole Kyar San 11,Other,223,0.598
+grilled Spinach 12,Vegetables,23,0.42
+full fat Mont Lin Ma Yar 13,Other,266,0.636
+lean Tofu Kyaw 14,Other,162,0.747
+smoked Pizza 15,Grains,228,1.809
+organic Butter 16,Dairy,683,12.707
+low fat Sausage 0,Meat,263,9.414
+grilled Cheese 1,Dairy,413,8.886
+low fat Mont Lin Ma Yar 2,Other,206,0.706
+steamed Tofu 3,Other,85,0.863
+grilled Yogurt 4,Dairy,54,1.577
+cooked Mala Hin 5,Other,181,1.092
+roasted Grape 6,Fruit,64,0.627
+raw Burger 7,Grains,301,3.976
+fresh Lamb 8,Meat,282,37.871
+wild Coconut 9,Fruit,371,1.248
+organic Squid 10,Seafood,79,3.473
+organic Coconut 11,Fruit,351,1.015
+raw Kyauk Kyaw 12,Other,119,0.463
+organic Grape 13,Fruit,72,0.669
+farm Mushroom 14,Vegetables,21,0.875
+smoked Corn 15,Grains,84,0.543
+steamed Pineapple 16,Fruit,43,0.771
+organic Mont Let Saung 0,Other,158,0.469
+raw Beef Curry 1,Meat,228,12.431
+fresh Pe Pyote 2,Other,176,0.564
+cooked Kyar San 3,Other,211,0.705
+farm Mont Lone Yay Paw 4,Other,239,0.46
+farm Laphet Thokel 5,Other,277,0.407
+farm Mont Lone Yay Paw 6,Other,261,0.514
+whole Gyin Thoke 7,Other,106,0.551
+whole Salmon 8,Seafood,237,6.066
+fresh Beef 9,Meat,244,32.273
+lean Shan Noodles 10,Other,218,0.736
+smoked Khauk Swe Thoke 11,Other,218,0.873
+organic Curry 12,Other,135,1.438
+wild Lettuce 13,Vegetables,14,0.59
+full fat Bread 14,Grains,281,1.139
+raw Kyauk Kyaw 15,Other,106,0.344
+steamed Mont Kywe The 16,Other,256,0.593
+farm Yogurt 0,Dairy,52,2.001
+smoked Kyauk Kyaw 1,Other,133,0.461
+smoked Ohn No Khao Swe 2,Other,289,0.696
+frozen Htamin Thoke 3,Other,172,0.637
+steamed Duck 4,Meat,348,5.926
+raw Pizza 5,Grains,297,1.865
+fresh Mango 6,Fruit,64,1.052
+fresh Mushroom 7,Vegetables,21,1.117
+smoked Tomato 8,Vegetables,20,1.601
+organic Tofu Kyaw 9,Other,206,0.802
+low fat Guava 10,Fruit,67,0.678
+low fat Pineapple 11,Fruit,49,0.741
+frozen Crab 12,Seafood,89,11.296
+frozen Bazun Hnut 13,Seafood,162,2.867
+cooked Fries 14,Grains,339,0.991
+cooked Mee Shay 15,Other,204,0.89
+farm Fish Curry 16,Seafood,143,2.174
+wild Squid 0,Seafood,80,3.253
+farm Burger 1,Grains,283,3.079
+wild Mushroom 2,Vegetables,22,0.959
+roasted Chicken 3,Meat,205,6.548
+frozen Khauk Swe Thoke 4,Other,208,0.919
+cooked Thagu Pyin 5,Other,191,0.433
+low fat Grape 6,Fruit,76,0.585
+raw Noodles 7,Grains,119,1.712
+lean Halawa 8,Other,387,0.847
+lean Tofu Nway 9,Other,93,0.771
+wild Pasta 10,Grains,142,1.55
+frozen Bread 11,Grains,298,1.165
+full fat Khauk Swe Thoke 12,Other,196,0.721
+low fat Tomato 13,Vegetables,21,1.48
+farm Nan Gyi Thoke 14,Other,212,0.658
+lean Watermelon 15,Fruit,30,0.535
+raw Gyin Thoke 16,Other,123,0.401
+wild Mont Pyar Thalet 0,Other,320,0.615
+steamed Khauk Swe Thoke 1,Other,215,0.859
+organic Mont Lin Ma Yar 2,Other,228,0.546
+wild Lettuce 3,Vegetables,14,0.637
+smoked Balachaung Kyaw 4,Other,254,1.208
+farm Mango 5,Fruit,52,1.029
+raw Khauk Swe Thoke 6,Other,241,0.858
+fresh Kyar Zan Thoke 7,Other,209,0.839
+farm Grape 8,Fruit,67,0.669
+steamed Pizza 9,Grains,283,2.058
+grilled Crab 10,Seafood,104,8.889
+roasted Prawn Curry 11,Seafood,141,3.488
+grilled Mont Let Saung 12,Other,180,0.569
+farm Mont Pyar Thalet 13,Other,295,0.551
+whole Shwe Yin Aye 14,Other,161,0.545
+full fat Htoe Mont 15,Other,303,0.707
+roasted Broccoli 16,Vegetables,30,0.377
+wild Nga Baung Htoke 0,Seafood,151,2.23
+grilled Broccoli 1,Vegetables,32,0.367
+frozen Chicken 2,Meat,207,7.271
+steamed Sanwin Makin 3,Other,270,0.809
+organic Nga Pi Yay 4,Other,100,0.953
+raw Guava 5,Fruit,59,0.685
+lean Pork 6,Meat,231,14.339
+whole Dan Bauk 7,Other,198,1.304
+organic Halawa 8,Other,349,0.842
+grilled Salmon 9,Seafood,216,4.33
+lean Avocado 10,Fruit,173,1.301
+whole Si Htamin 11,Grains,199,1.105
+whole Cheese 12,Dairy,416,8.954
+raw Mohinga 13,Other,114,0.763
+cooked Pizza 14,Grains,242,1.898
+farm Bread 15,Grains,251,1.247
+fresh Crab 16,Seafood,102,10.507
+lean Strawberry 0,Fruit,34,0.844
+organic Beef 1,Meat,241,27.958
+organic Tofu 2,Other,83,0.919
+frozen Coconut 3,Fruit,378,1.246
+raw Carrot 4,Vegetables,46,0.359
+farm Carrot 5,Vegetables,41,0.33
+farm Tofu 6,Other,86,0.961
+lean Orange 7,Fruit,50,0.426
+fresh Htamin Kyaw 8,Grains,226,0.868
+low fat Cabbage 9,Vegetables,26,0.326
+smoked Pone Yay Gyi 10,Other,119,0.839
+fresh Khauk Swe Thoke 11,Other,241,0.849
+fresh Pasta 12,Grains,138,1.353
+organic Spinach 13,Vegetables,23,0.495
+lean Lamb 14,Meat,311,41.033
+raw Guava 15,Fruit,71,0.639
+steamed Pineapple 16,Fruit,52,0.598
+cooked Butter 0,Dairy,764,9.318
+full fat Eggs 1,Meat,137,4.221
+full fat Squid 2,Seafood,85,4.037
+grilled Squid 3,Seafood,98,3.673
+cooked Corn 4,Grains,86,0.53
+grilled Mont Lin Ma Yar 5,Other,221,0.483
+farm Cheese 6,Dairy,355,8.752
+whole E Kya Kway 7,Other,363,0.667
+low fat Salad 8,Vegetables,37,0.697
+lean Nga Shwe Chauk Kyaw 9,Seafood,247,2.382
+frozen Grape 10,Fruit,60,0.788
+wild Corn 11,Grains,81,0.672
+raw Potato 12,Vegetables,83,0.251
+farm Si Htamin 13,Grains,173,1.141
+roasted Mont Pyar Thalet 14,Other,261,0.566
+steamed Kyay Oh 15,Other,167,0.984
+wild Mushroom 16,Vegetables,21,0.846
+frozen Mohinga 0,Other,93,0.763
+full fat Mont Lin Ma Yar 1,Other,234,0.693
+organic Tofu 2,Other,68,1.091
+organic Sausage 3,Meat,293,8.29
+roasted Mont Kywe The 4,Other,245,0.522
+grilled Halawa 5,Other,362,0.916
+farm Htamin Kyaw 6,Grains,196,1.168
+farm Eggs 7,Meat,151,3.928
+roasted Grape 8,Fruit,65,0.757
+cooked Tofu Nway 9,Other,108,0.825
+lean Mont Kywe The 10,Other,286,0.534
+cooked Carrot 11,Vegetables,41,0.324
+raw Yogurt 12,Dairy,62,1.619
+roasted Cucumber 13,Vegetables,17,0.477
+farm Htoe Mont 14,Other,310,0.493
+farm Nga Shwe Chauk Kyaw 15,Seafood,224,2.279
+wild E Kya Kway 16,Other,288,0.66
+lean Lettuce 0,Vegetables,14,0.547
+lean Nga Pi Yay 1,Other,91,0.951
+organic Mango 2,Fruit,59,1.008
+organic Samosa Thoke 3,Other,288,0.783
+frozen Chicken 4,Meat,257,5.569
+raw Mohinga 5,Other,86,0.816
+full fat Cheese 6,Dairy,415,8.905
+farm Guava 7,Fruit,68,0.53
+frozen Mont Let Saung 8,Other,204,0.473
+wild Burger 9,Grains,270,3.436
+full fat Htoe Mont 10,Other,280,0.594
+grilled Mont Pyar Thalet 11,Other,309,0.507
+roasted Si Htamin 12,Grains,183,0.937
+full fat Pone Yay Gyi 13,Other,103,0.807
+organic Mala Hin 14,Other,147,0.866
+wild Pork 15,Meat,258,13.063
+smoked Butter 16,Dairy,741,9.625
+lean Laphet Thokel 0,Other,247,0.556
+grilled Kyar Zan Hin 1,Other,168,0.676
+wild Pone Yay Gyi 2,Other,116,0.679
+frozen Samosa Thoke 3,Other,272,0.946
+frozen Pork 4,Meat,206,13.134
+farm Pe Pyote 5,Other,157,0.517
+full fat Chicken Curry 6,Meat,203,3.048
+whole Sanwin Makin 7,Other,331,0.596
+roasted Chocolate 8,Other,562,5.765
+farm Nga Pi Yay 9,Other,87,1.192
+full fat Tofu Thoke 10,Other,129,0.767
+smoked Carrot 11,Vegetables,40,0.256
+steamed Ohn No Khao Swe 12,Other,318,0.77
+wild Guava 13,Fruit,72,0.687
+low fat Kyar Zan Hin 14,Other,215,0.737
+lean Squid 15,Seafood,95,3.665
+farm Cucumber 16,Vegetables,17,0.596
+whole Balachaung Kyaw 0,Other,280,1.293
+low fat Lettuce 1,Vegetables,13,0.565
+steamed Mont Lin Ma Yar 2,Other,245,0.64
+roasted Kyar San 3,Other,215,0.682
+farm Papaya 4,Fruit,47,0.674
+organic Pork Curry 5,Meat,189,4.291
+fresh Mont Let Saung 6,Other,164,0.55
+smoked Sausage 7,Meat,318,6.869
+low fat Fries 8,Grains,339,1.058
+fresh Beef Curry 9,Meat,192,11.772
+wild Let Thoke Sone 10,Other,189,0.615
+low fat Banana 11,Fruit,93,0.669
+full fat Chicken Curry 12,Meat,196,3.775
+roasted Tofu Thoke 13,Other,121,0.762
+full fat Kyar San 14,Other,229,0.555
+fresh Pe Pyote 15,Other,137,0.45
+wild Gyin Thoke 16,Other,130,0.574
+farm Banana 0,Fruit,93,0.759
+full fat Mushroom 1,Vegetables,23,1.095
+full fat Squid 2,Seafood,98,3.51
+whole Samosa Thoke 3,Other,298,0.664
+low fat Salmon 4,Seafood,209,5.135
+smoked Nan Gyi Thoke 5,Other,224,0.596
+wild Sanwin Makin 6,Other,287,0.653
+farm Mee Shay 7,Other,188,0.689
+steamed Lettuce 8,Vegetables,13,0.704
+wild Let Thoke Sone 9,Other,189,0.598
+cooked Mont Lone Yay Paw 10,Other,249,0.557
+cooked Potato 11,Vegetables,71,0.262
+full fat Curry 12,Other,140,1.45
+raw Prawn Curry 13,Seafood,114,2.665
+roasted Apple 14,Fruit,49,0.378
+full fat Apple 15,Fruit,54,0.396
+wild Htoe Mont 16,Other,290,0.636
+roasted Eggs 0,Meat,148,4.301
+steamed Nga Shwe Chauk Kyaw 1,Seafood,281,1.795
+roasted Corn 2,Grains,96,0.572
+raw Eggs 3,Meat,144,5.23
+farm Noodles 4,Grains,139,1.662
+full fat Chicken Curry 5,Meat,180,3.482
+farm Coconut 6,Fruit,370,1.114
+organic Milk 7,Dairy,38,1.537
+cooked Prawn Curry 8,Seafood,111,2.479
+roasted Mont Let Saung 9,Other,195,0.573
+wild Nan Gyi Thoke 10,Other,194,0.711
+farm Mala Hin 11,Other,194,1.11
+wild Nga Shwe Chauk Kyaw 12,Seafood,283,2.198
+fresh Lamb 13,Meat,290,36.375
+organic Cheese 14,Dairy,348,9.5
+organic Htoe Mont 15,Other,276,0.535
+raw Grape 16,Fruit,67,0.736
+grilled Shan Noodles 0,Other,162,0.749
+fresh Prawn Curry 1,Seafood,136,3.142
+low fat Wet Thar Dote Htoe 2,Meat,287,6.482
+grilled Salad 3,Vegetables,39,0.505
+roasted Kyauk Kyaw 4,Other,113,0.334
+farm Si Htamin 5,Grains,196,0.958
+fresh Mont Pyar Thalet 6,Other,288,0.608
+low fat Pork 7,Meat,234,13.428
+smoked Beef Curry 8,Meat,228,10.292
+farm Tofu Nway 9,Other,112,0.894
+roasted Htamin Kyaw 10,Grains,212,1.18
+wild Pe Pyote 11,Other,163,0.425
+steamed Rice 12,Grains,134,2.74
+smoked Milk 13,Dairy,38,1.426
+grilled Kyar Zan Thoke 14,Other,183,0.814
+whole Chicken Curry 15,Meat,162,3.109
+lean Watermelon 16,Fruit,27,0.534
+wild Mont Kywe The 0,Other,217,0.55
+frozen Pe Pyote 1,Other,167,0.415
+organic Mont Let Saung 2,Other,167,0.439
+frozen Sanwin Makin 3,Other,352,0.66
+roasted Mont Let Saung 4,Other,166,0.457
+farm Curry 5,Other,127,1.492
+steamed Broccoli 6,Vegetables,36,0.431
+steamed Lamb 7,Meat,300,43.8
+whole Nan Gyi Thoke 8,Other,187,0.629
+low fat Banana 9,Fruit,95,0.682
+whole Cabbage 10,Vegetables,26,0.373
+frozen Mont Lin Ma Yar 11,Other,236,0.666
+cooked Palata 12,Other,265,0.741
+wild Milk 13,Dairy,39,1.47
+lean Prawn Curry 14,Seafood,121,3.464
+low fat Salad 15,Vegetables,31,0.484
+roasted Nga Pi Yay 16,Other,77,1.033
+full fat Mohinga 0,Other,103,0.93
+smoked Pe Pyote 1,Other,162,0.6
+roasted Shwe Yin Aye 2,Other,162,0.473
+farm Banana 3,Fruit,96,0.765
+whole Coconut 4,Fruit,350,1.205
+grilled Laphet Thokel 5,Other,250,0.533
+roasted Let Thoke Sone 6,Other,162,0.603
+whole Samosa Thoke 7,Other,235,0.944
+wild Mont Pyar Thalet 8,Other,331,0.657
+grilled Mont Lin Ma Yar 9,Other,207,0.663
+organic Orange 10,Fruit,44,0.447
+lean Mont Let Saung 11,Other,181,0.558
+frozen Chocolate 12,Other,614,5.763
+roasted Corn 13,Grains,81,0.649
+roasted Pork Curry 14,Meat,242,5.67
+steamed Grape 15,Fruit,70,0.609
+raw Balachaung Kyaw 16,Other,269,1.274
+cooked Salad 0,Vegetables,32,0.713
+cooked Banana 1,Fruit,86,0.789
+frozen Cucumber 2,Vegetables,17,0.577
+cooked Rice 3,Grains,145,2.635
+organic Orange 4,Fruit,47,0.456
+whole Lamb 5,Meat,264,40.592
+roasted Chicken 6,Meat,220,7.759
+organic Kyar Zan Thoke 7,Other,199,0.694
+steamed Tuna 8,Seafood,119,5.1
+lean Pasta 9,Grains,113,1.441
+whole Sausage 10,Meat,313,6.525
+whole Mont Lone Yay Paw 11,Other,225,0.452
+cooked Shrimp 12,Seafood,113,3.119
+roasted Mont Kywe The 13,Other,214,0.544
+wild Mont Pyar Thalet 14,Other,271,0.501
+steamed Samosa Thoke 15,Other,298,0.918
+lean Tofu 16,Other,84,1.04
+wild Sanwin Makin 0,Other,335,0.734
+smoked Chicken Curry 1,Meat,162,3.76
+steamed Dan Bauk 2,Other,216,1.07
+whole Chocolate 3,Other,482,4.405
+roasted Nga Pi Yay 4,Other,88,0.86
+whole Yogurt 5,Dairy,59,1.883
+farm Pizza 6,Grains,289,2.003
+organic Chicken 7,Meat,238,5.88
+cooked Htamin Thoke 8,Other,220,0.811
+roasted Halawa 9,Other,366,0.807
+wild Mushroom 10,Vegetables,19,1.012
+full fat Orange 11,Fruit,47,0.554
+steamed Cucumber 12,Vegetables,17,0.582
+steamed Mala Hin 13,Other,149,0.854
+full fat Mont Lin Ma Yar 14,Other,221,0.686
+steamed Papaya 15,Fruit,48,0.578
+fresh Crab 16,Seafood,103,11.158
+cooked Mont Lone Yay Paw 0,Other,230,0.401
+lean Balachaung Kyaw 1,Other,296,1.112
+organic Cabbage 2,Vegetables,22,0.424
+smoked Watermelon 3,Fruit,33,0.485
+steamed Cabbage 4,Vegetables,23,0.429
+lean Wet Thar Dote Htoe 5,Meat,273,6.681
+whole Mont Lin Ma Yar 6,Other,231,0.613
+smoked Watermelon 7,Fruit,31,0.555
+low fat Laphet Thokel 8,Other,223,0.573
+low fat Chicken 9,Meat,220,7.681
+organic Sausage 10,Meat,275,7.682
+full fat Carrot 11,Vegetables,42,0.324
+fresh Mee Shay 12,Other,189,0.949
+full fat Rice 13,Grains,114,2.317
+raw Khauk Swe Thoke 14,Other,202,0.724
+organic Mushroom 15,Vegetables,23,1.09
+steamed Mohinga 16,Other,105,0.732
+fresh Khauk Swe Thoke 0,Other,261,0.902
+frozen Pone Yay Gyi 1,Other,108,0.705
+farm Mont Pyar Thalet 2,Other,316,0.549
+full fat Pizza 3,Grains,274,2.013
+steamed Orange 4,Fruit,42,0.407
+roasted Mango 5,Fruit,51,0.777
+full fat Avocado 6,Fruit,155,1.602
+steamed Mohinga 7,Other,91,0.645
+organic Mee Shay 8,Other,236,0.816
+wild Kyar Zan Thoke 9,Other,204,0.723
+wild Cucumber 10,Vegetables,15,0.521
+frozen Crab 11,Seafood,110,10.3
+whole Grape 12,Fruit,67,0.59
+cooked Salad 13,Vegetables,33,0.707
+smoked Chicken Curry 14,Meat,200,3.938
+smoked Mont Lone Yay Paw 15,Other,275,0.593
+frozen Mont Kywe The 16,Other,270,0.551
+frozen Halawa 0,Other,369,0.927
+frozen Noodles 1,Grains,122,1.241
+full fat Pone Yay Gyi 2,Other,126,0.857
+full fat Orange 3,Fruit,44,0.591
+cooked Pork Curry 4,Meat,188,5.664
+smoked Strawberry 5,Fruit,28,0.963
+organic Carrot 6,Vegetables,42,0.261
+grilled Potato 7,Vegetables,70,0.309
+low fat Shrimp 8,Seafood,104,3.492
+low fat E Kya Kway 9,Other,291,0.657
+lean Grape 10,Fruit,63,0.794
+grilled Gyin Thoke 11,Other,108,0.421
+roasted Milk 12,Dairy,48,1.296
+full fat Rice 13,Grains,144,3.195
+grilled Mont Lin Ma Yar 14,Other,249,0.598
+wild Mont Lone Yay Paw 15,Other,242,0.437
+farm Si Htamin 16,Grains,201,0.959
+steamed Wet Thar Dote Htoe 0,Meat,249,6.062
+frozen Nan Gyi Thoke 1,Other,249,0.569
+raw Cucumber 2,Vegetables,18,0.555
+organic Dan Bauk 3,Other,222,1.181
+fresh Tofu Thoke 4,Other,119,0.707
+organic Sanwin Makin 5,Other,294,0.732
+whole Grape 6,Fruit,70,0.626
+steamed Shwe Yin Aye 7,Other,143,0.437
+lean Nan Gyi Thoke 8,Other,215,0.771
+wild Cabbage 9,Vegetables,24,0.392
+whole Mont Lone Yay Paw 10,Other,297,0.537
+low fat Yogurt 11,Dairy,55,1.61
+wild Shan Noodles 12,Other,183,0.601
+whole Bazun Hnut 13,Seafood,149,2.01
+frozen Kyar San 14,Other,178,0.694
+cooked Khayan Thi Hnut 15,Vegetables,91,0.556
+smoked Palata 16,Other,278,0.8
+raw Burger 0,Grains,260,3.029
+wild Apple 1,Fruit,48,0.454
+frozen Yogurt 2,Dairy,63,1.627
+cooked Cabbage 3,Vegetables,25,0.45
+fresh Cucumber 4,Vegetables,16,0.47
+steamed Tofu Nway 5,Other,91,0.824
+cooked Balachaung Kyaw 6,Other,253,1.335
+grilled Onion 7,Vegetables,42,0.398
+frozen Bazun Hnut 8,Seafood,168,2.381
+frozen Papaya 9,Fruit,45,0.515
+roasted Tofu 10,Other,83,0.935
+steamed Khayan Thi Hnut 11,Vegetables,92,0.684
+organic Salad 12,Vegetables,31,0.535
+roasted Potato 13,Vegetables,72,0.272
+raw Nga Shwe Chauk Kyaw 14,Seafood,233,1.956
+low fat Cabbage 15,Vegetables,26,0.474
+whole Ohn No Khao Swe 16,Other,272,0.566
+lean Htamin Kyaw 0,Grains,231,1.176
+low fat Mala Hin 1,Other,149,0.867
+organic Butter 2,Dairy,623,12.666
+fresh Pe Pyote 3,Other,137,0.479
+organic Si Htamin 4,Grains,176,1.047
+roasted Milk 5,Dairy,47,1.243
+lean Orange 6,Fruit,50,0.489
+whole Beef 7,Meat,252,23.443
+roasted Pizza 8,Grains,255,2.332
+frozen Shwe Yin Aye 9,Other,171,0.508
+cooked Pineapple 10,Fruit,49,0.831
+cooked Mala Hin 11,Other,154,1.039
+low fat Khayan Thi Hnut 12,Vegetables,94,0.615
+roasted Fish Curry 13,Seafood,146,2.31
+frozen Cucumber 14,Vegetables,16,0.561
+smoked Kyay Oh 15,Other,173,0.814
+fresh Guava 16,Fruit,58,0.676
+grilled Pork 0,Meat,227,12.168
+farm Tofu Thoke 1,Other,140,0.882
+fresh Guava 2,Fruit,73,0.672
+lean Khauk Swe Thoke 3,Other,250,0.815
+raw Crab 4,Seafood,108,9.748
+whole Strawberry 5,Fruit,34,0.953
+lean Spinach 6,Vegetables,21,0.484
+cooked Mango 7,Fruit,65,1.048
+roasted Tofu Thoke 8,Other,130,0.848
+full fat Prawn Curry 9,Seafood,121,2.626
+whole Curry 10,Other,125,1.266
+steamed Dan Bauk 11,Other,207,1.296
+lean Palata 12,Other,284,0.603
+fresh Prawn Curry 13,Seafood,118,2.523
+whole Pineapple 14,Fruit,53,0.764
+organic Orange 15,Fruit,42,0.499
+raw Carrot 16,Vegetables,39,0.336
+frozen Mushroom 0,Vegetables,23,0.813
+wild Milk 1,Dairy,45,1.116
+full fat Pineapple 2,Fruit,48,0.712
+lean Shrimp 3,Seafood,111,2.7
+wild Spinach 4,Vegetables,20,0.595
+lean Kyar Zan Hin 5,Other,183,0.833
+low fat Strawberry 6,Fruit,37,0.792
+full fat Bazun Hnut 7,Seafood,132,2.666
+frozen Tuna 8,Seafood,128,5.33
+whole Lettuce 9,Vegetables,16,0.49
+cooked Pe Pyote 10,Other,142,0.496
+lean Guava 11,Fruit,65,0.493
+lean Mont Let Saung 12,Other,206,0.447
+grilled Shan Noodles 13,Other,162,0.782
+organic Sanwin Makin 14,Other,300,0.628
+steamed Corn 15,Grains,93,0.594
+whole Khauk Swe Thoke 16,Other,221,0.669
+frozen Sausage 0,Meat,264,8.38
+roasted Si Htamin 1,Grains,174,0.942
+low fat Lamb 2,Meat,297,32.875
+lean Palata 3,Other,284,0.716
+full fat Nga Shwe Chauk Kyaw 4,Seafood,239,2.313
+lean Htamin Kyaw 5,Grains,188,0.951
+whole Kyar Zan Thoke 6,Other,185,0.571
+frozen Mee Shay 7,Other,214,0.814
+lean Palata 8,Other,306,0.712
+low fat Lettuce 9,Vegetables,15,0.688
+farm Khauk Swe Thoke 10,Other,255,0.691
+whole Fish Curry 11,Seafood,138,2.819
+grilled Beef Curry 12,Meat,197,13.324
+raw Nga Pi Yay 13,Other,96,1.153
+wild Gyin Thoke 14,Other,115,0.524
+low fat Lettuce 15,Vegetables,13,0.712
+lean Chocolate 16,Other,550,4.995
+whole Pe Pyote 0,Other,165,0.465
+grilled Nga Shwe Chauk Kyaw 1,Seafood,221,2.019
+fresh Curry 2,Other,154,1.278
+lean Pizza 3,Grains,235,1.753
+steamed Pizza 4,Grains,277,1.911
+cooked Palata 5,Other,311,0.725
+grilled Burger 6,Grains,270,3.805
+farm Bread 7,Grains,298,1.169
+frozen Milk 8,Dairy,46,1.072
+low fat Htoe Mont 9,Other,305,0.58
+full fat Mushroom 10,Vegetables,23,1.129
+cooked Pineapple 11,Fruit,43,0.58
+organic Guava 12,Fruit,77,0.711
+organic Yogurt 13,Dairy,63,1.823
+lean Crab 14,Seafood,98,8.995
+whole Khayan Thi Hnut 15,Vegetables,92,0.614
+organic Nga Baung Htoke 16,Seafood,173,2.061
+frozen Tofu Nway 0,Other,106,0.777
+whole Butter 1,Dairy,780,11.22
+grilled Nga Pi Yay 2,Other,94,1.014
+frozen Khauk Swe Thoke 3,Other,260,0.929
+grilled Pe Pyote 4,Other,177,0.482
+raw Pone Yay Gyi 5,Other,121,0.744
+steamed Mango 6,Fruit,61,0.855
+farm Pe Pyote 7,Other,172,0.472
+frozen Samosa Thoke 8,Other,296,0.64
+smoked Pizza 9,Grains,274,2.014
+fresh Guava 10,Fruit,64,0.533
+fresh Potato 11,Vegetables,83,0.353
+farm Avocado 12,Fruit,163,1.534
+whole Mont Lone Yay Paw 13,Other,228,0.492
+whole Lamb 14,Meat,273,45.078
+lean Strawberry 15,Fruit,30,0.828
+raw Mont Lone Yay Paw 16,Other,265,0.443
+low fat Salad 0,Vegetables,33,0.596
+wild Palata 1,Other,336,0.757
+steamed Yogurt 2,Dairy,62,1.467
+raw Mont Lone Yay Paw 3,Other,227,0.411
+grilled Htawbat Htamin 4,Grains,181,1.014
+farm Kyar San 5,Other,222,0.689
+low fat Orange 6,Fruit,49,0.52
+roasted Bread 7,Grains,287,1.048
+cooked Tomato 8,Vegetables,16,1.422
+grilled Lamb 9,Meat,294,34.644
+roasted Burger 10,Grains,315,3.35
+full fat Samosa Thoke 11,Other,267,0.802
+raw Banana 12,Fruit,83,0.67
+grilled Beef 13,Meat,219,27.772
+cooked Burger 14,Grains,286,2.919
+raw Nga Pi Yay 15,Other,97,0.852
+frozen Pork 16,Meat,246,11.942
+steamed Balachaung Kyaw 0,Other,254,1.256
+cooked Bazun Hnut 1,Seafood,139,2.072
+raw Halawa 2,Other,331,0.936
+organic Cheese 3,Dairy,423,8.24
+lean Cucumber 4,Vegetables,15,0.519
+full fat Noodles 5,Grains,130,1.793
+wild Let Thoke Sone 6,Other,206,0.586
+frozen Duck 7,Meat,291,6.2
+roasted Squid 8,Seafood,89,4.412
+organic Milk 9,Dairy,45,1.166
+farm Gyin Thoke 10,Other,107,0.566
+fresh Papaya 11,Fruit,41,0.673
+frozen Tomato 12,Vegetables,18,1.306
+cooked Bazun Hnut 13,Seafood,137,2.546
+smoked Wet Thar Dote Htoe 14,Meat,284,6.295
+low fat Duck 15,Meat,357,4.44
+farm Sanwin Makin 16,Other,325,0.572
+fresh Tofu 0,Other,71,1.116
+smoked Gyin Thoke 1,Other,104,0.531
+organic Bread 2,Grains,256,0.999
+grilled Mont Pyar Thalet 3,Other,322,0.485
+raw Balachaung Kyaw 4,Other,257,1.143
+organic Mee Shay 5,Other,235,0.795
+cooked Khauk Swe Thoke 6,Other,202,0.704
+cooked Dan Bauk 7,Other,237,0.97
+farm Strawberry 8,Fruit,32,0.84
+low fat Laphet Thokel 9,Other,224,0.469
+grilled Onion 10,Vegetables,42,0.358
+smoked Nga Pi Yay 11,Other,98,1.05
+farm Chocolate 12,Other,628,5.981
+smoked Htoe Mont 13,Other,248,0.562
+roasted Laphet Thokel 14,Other,223,0.546
+roasted Pork Curry 15,Meat,227,5.251
+raw Orange 16,Fruit,43,0.431
+farm Tomato 0,Vegetables,19,1.372
+lean Beef 1,Meat,261,27.875
+full fat Tofu Kyaw 2,Other,164,0.77
+low fat Tofu Thoke 3,Other,157,0.931
+farm Shan Noodles 4,Other,217,0.601
+farm Mont Kywe The 5,Other,224,0.414
+low fat Prawn Curry 6,Seafood,115,2.781
+low fat Duck 7,Meat,289,5.101
+raw Ohn No Khao Swe 8,Other,282,0.769
+farm Pone Yay Gyi 9,Other,118,0.689
+organic Crab 10,Seafood,86,8.105
+steamed Let Thoke Sone 11,Other,167,0.616
+steamed Orange 12,Fruit,43,0.537
+organic Onion 13,Vegetables,42,0.396
+wild Nga Pi Yay 14,Other,93,1.085
+whole Mushroom 15,Vegetables,24,0.997
+whole Pork 16,Meat,220,9.755
+fresh Si Htamin 0,Grains,226,1.18
+low fat Banana 1,Fruit,94,0.617
+organic Tuna 2,Seafood,119,5.318
+wild Kyay Oh 3,Other,186,0.968
+farm Dan Bauk 4,Other,194,1.154
+steamed Corn 5,Grains,92,0.571
+raw Potato 6,Vegetables,80,0.329
+cooked Khauk Swe Thoke 7,Other,232,0.92
+fresh Kyauk Kyaw 8,Other,121,0.392
+farm Corn 9,Grains,99,0.604
+low fat Laphet Thokel 10,Other,215,0.477
+roasted Si Htamin 11,Grains,228,0.876
+raw Kyay Oh 12,Other,201,0.999
+frozen Papaya 13,Fruit,39,0.551
+low fat Burger 14,Grains,297,2.999
+frozen Nga Shwe Chauk Kyaw 15,Seafood,219,2.001
+full fat Shrimp 16,Seafood,102,3.473
+whole Beef Curry 0,Meat,194,11.153
+whole Noodles 1,Grains,136,1.738
+farm Squid 2,Seafood,91,3.6
+roasted Tofu Thoke 3,Other,157,0.895
+low fat Kyar Zan Hin 4,Other,169,0.592
+roasted Samosa Thoke 5,Other,249,0.808
+low fat Chocolate 6,Other,594,5.023
+raw Sausage 7,Meat,306,6.54
+farm Tofu 8,Other,72,1.149
+whole Lamb 9,Meat,327,33.99
+fresh Kyar Zan Hin 10,Other,185,0.647
+frozen Htawbat Htamin 11,Grains,178,0.785
+lean Beef 12,Meat,213,29.866
+frozen Bread 13,Grains,265,1.099
+steamed Rice 14,Grains,145,2.417
+roasted Thagu Pyin 15,Other,199,0.482
+steamed Milk 16,Dairy,43,1.167
+smoked Pe Pyote 0,Other,166,0.512
+fresh Tuna 1,Seafood,120,3.699
+fresh Cucumber 2,Vegetables,14,0.406
+wild Mont Lone Yay Paw 3,Other,268,0.466
+fresh Cheese 4,Dairy,355,10.179
+roasted Sausage 5,Meat,282,8.515
+steamed Mala Hin 6,Other,174,1.025
+low fat Dan Bauk 7,Other,215,1.407
+full fat Cheese 8,Dairy,378,8.053
+wild Spinach 9,Vegetables,20,0.485
+organic Pe Pyote 10,Other,150,0.427
+wild Tofu Thoke 11,Other,131,0.809
+lean Fish Curry 12,Seafood,148,2.612
+steamed Butter 13,Dairy,766,11.568
+frozen Cheese 14,Dairy,429,8.856
+low fat Kyauk Kyaw 15,Other,112,0.417
+smoked Potato 16,Vegetables,78,0.359
+farm Onion 0,Vegetables,36,0.41
+low fat Pork Curry 1,Meat,229,4.985
+farm Shrimp 2,Seafood,102,3.25
+fresh Crab 3,Seafood,86,9.86
+low fat Chicken 4,Meat,264,7.727
+raw Kyar San 5,Other,173,0.564
+lean Pone Yay Gyi 6,Other,94,0.704
+smoked Papaya 7,Fruit,47,0.554
+cooked Nga Pi Yay 8,Other,85,0.802
+grilled Tofu Kyaw 9,Other,171,0.981
+fresh Let Thoke Sone 10,Other,198,0.527
+farm Carrot 11,Vegetables,43,0.35
+roasted Pizza 12,Grains,237,1.724
+farm Dan Bauk 13,Other,233,1.39
+full fat Htamane 14,Other,306,0.703
+wild Fries 15,Grains,314,1.231
+grilled Tofu Nway 16,Other,102,0.646
+roasted Mont Lone Yay Paw 0,Other,247,0.583
+organic Onion 1,Vegetables,46,0.365
+grilled Noodles 2,Grains,158,1.576
+steamed Tofu 3,Other,78,0.875
+wild Eggs 4,Meat,168,4.432
+low fat Potato 5,Vegetables,66,0.29
+farm E Kya Kway 6,Other,295,0.588
+lean Guava 7,Fruit,69,0.522
+full fat Mushroom 8,Vegetables,19,0.881
+frozen Cheese 9,Dairy,403,9.517
+whole Nga Pi Yay 10,Other,82,1.169
+wild Htamin Kyaw 11,Grains,222,1.11
+full fat Duck 12,Meat,375,6.209
+roasted Pork Curry 13,Meat,253,4.41
+frozen Pizza 14,Grains,257,2.292
+fresh Eggs 15,Meat,146,3.925
+wild Khauk Swe Thoke 16,Other,202,0.789
+organic Corn 0,Grains,87,0.638
+fresh Tomato 1,Vegetables,18,1.295
+grilled Tuna 2,Seafood,120,4.116
+grilled Prawn Curry 3,Seafood,141,3.205
+whole Pineapple 4,Fruit,45,0.592
+cooked Gyin Thoke 5,Other,121,0.441
+cooked Cucumber 6,Vegetables,15,0.428
+full fat Mee Shay 7,Other,196,0.718
+smoked Salad 8,Vegetables,36,0.561
+fresh Kyay Oh 9,Other,160,0.889
+fresh Tofu Nway 10,Other,88,0.657
+raw Nan Gyi Thoke 11,Other,199,0.727
+roasted Thagu Pyin 12,Other,220,0.54
+grilled Let Thoke Sone 13,Other,170,0.676
+full fat Kyar Zan Hin 14,Other,200,0.709
+full fat Wet Thar Dote Htoe 15,Meat,277,5.116
+frozen Mala Hin 16,Other,149,0.924
+low fat Nga Shwe Chauk Kyaw 0,Seafood,270,1.976
+whole Banana 1,Fruit,99,0.733
+raw Cabbage 2,Vegetables,23,0.467
+full fat Broccoli 3,Vegetables,38,0.372
+fresh Palata 4,Other,261,0.592
+frozen Mont Lin Ma Yar 5,Other,265,0.548
+steamed Cucumber 6,Vegetables,16,0.502
+wild Mohinga 7,Other,106,0.674
+roasted Htoe Mont 8,Other,235,0.553
+raw Htamane 9,Other,288,0.537
+cooked Strawberry 10,Fruit,29,0.894
+grilled Curry 11,Other,128,1.616
+full fat Shan Noodles 12,Other,217,0.719
+cooked Carrot 13,Vegetables,43,0.261
+organic Mont Let Saung 14,Other,193,0.542
+organic Palata 15,Other,308,0.69
+organic Htoe Mont 16,Other,296,0.522
+organic Mohinga 0,Other,103,0.859
+full fat Khauk Swe Thoke 1,Other,252,0.745
+roasted Nga Shwe Chauk Kyaw 2,Seafood,217,1.774
+farm Pork 3,Meat,248,13.224
+full fat Rice 4,Grains,116,2.321
+smoked Prawn Curry 5,Seafood,126,3.094
+lean Squid 6,Seafood,97,3.707
+full fat Mont Kywe The 7,Other,281,0.461
+low fat Shan Noodles 8,Other,218,0.656
+steamed Cheese 9,Dairy,343,10.154
+wild Mohinga 10,Other,89,0.734
+farm Mushroom 11,Vegetables,22,0.821
+cooked Mee Shay 12,Other,230,0.755
+wild Papaya 13,Fruit,37,0.584
+raw Thagu Pyin 14,Other,208,0.542
+raw Mohinga 15,Other,98,0.708
+frozen Salmon 16,Seafood,185,5.52
+wild Cabbage 0,Vegetables,24,0.366
+whole Mont Let Saung 1,Other,160,0.414
+whole Pasta 2,Grains,140,1.393
+whole Shan Noodles 3,Other,166,0.74
+wild Kyar San 4,Other,197,0.669
+farm Htamin Thoke 5,Other,196,0.61
+raw Chicken Curry 6,Meat,183,3.43
+lean Onion 7,Vegetables,36,0.417
+frozen Mont Lone Yay Paw 8,Other,287,0.447
+smoked Nga Pi Yay 9,Other,88,1.018
+fresh Cabbage 10,Vegetables,29,0.411
+grilled Mee Shay 11,Other,186,0.794
+organic Tofu Thoke 12,Other,125,0.874
+full fat Wet Thar Dote Htoe 13,Meat,261,6.041
+farm Pork Curry 14,Meat,227,4.49
+low fat Khayan Thi Hnut 15,Vegetables,94,0.64
+roasted Tofu Kyaw 16,Other,182,0.929
+fresh Let Thoke Sone 0,Other,202,0.608
+frozen Bread 1,Grains,261,1.279
+low fat Mont Lone Yay Paw 2,Other,247,0.471
+smoked Coconut 3,Fruit,319,1.294
+low fat Khauk Swe Thoke 4,Other,216,0.891
+fresh Grape 5,Fruit,72,0.722
+fresh Mont Lone Yay Paw 6,Other,272,0.458
+steamed Bazun Hnut 7,Seafood,129,2.485
+cooked Beef 8,Meat,218,30.065
+whole Watermelon 9,Fruit,31,0.455
+fresh Watermelon 10,Fruit,32,0.521
+low fat Thagu Pyin 11,Other,179,0.489
+smoked Salmon 12,Seafood,226,4.83
+full fat Shrimp 13,Seafood,100,2.44
+whole Milk 14,Dairy,43,1.467
+full fat E Kya Kway 15,Other,367,0.665
+roasted Mango 16,Fruit,59,0.95
+steamed Tuna 0,Seafood,141,4.221
+smoked Nga Shwe Chauk Kyaw 1,Seafood,269,1.693
+frozen Tofu 2,Other,74,0.921
+full fat Nga Baung Htoke 3,Seafood,180,1.787
+low fat Tofu Kyaw 4,Other,174,0.815
+wild Fish Curry 5,Seafood,137,2.289
+raw Samosa Thoke 6,Other,274,0.948
+fresh Tofu Kyaw 7,Other,158,0.911
+wild Onion 8,Vegetables,39,0.467
+grilled Pineapple 9,Fruit,47,0.785
+roasted Watermelon 10,Fruit,31,0.492
+low fat Tofu Nway 11,Other,92,0.855
+lean Htawbat Htamin 12,Grains,191,0.964
+grilled Shrimp 13,Seafood,100,3.207
+fresh Curry 14,Other,136,1.515
+frozen Tofu Kyaw 15,Other,172,0.981
+lean Watermelon 16,Fruit,26,0.524
+steamed Fries 0,Grains,327,1.361
+roasted Khauk Swe Thoke 1,Other,204,0.946
+wild Cheese 2,Dairy,415,8.078
+farm Si Htamin 3,Grains,209,1.121
+farm Shrimp 4,Seafood,87,2.621
+frozen Coconut 5,Fruit,371,0.996
+farm Dan Bauk 6,Other,241,1.329
+farm Tofu Thoke 7,Other,147,0.886
+whole Watermelon 8,Fruit,33,0.455
+raw Fries 9,Grains,302,1.438
+wild Grape 10,Fruit,64,0.683
+farm Palata 11,Other,273,0.67
+frozen Nga Shwe Chauk Kyaw 12,Seafood,221,2.033
+lean Shan Noodles 13,Other,196,0.59
+low fat Kyay Oh 14,Other,167,0.733
+steamed Salad 15,Vegetables,37,0.667
+farm Pasta 16,Grains,131,1.486
+farm Rice 0,Grains,112,2.582
+low fat Lamb 1,Meat,279,37.305
+cooked Rice 2,Grains,138,2.993
+raw Mont Lin Ma Yar 3,Other,233,0.655
+organic Kyauk Kyaw 4,Other,121,0.321
+wild Tofu Thoke 5,Other,152,0.679
+farm Prawn Curry 6,Seafood,149,2.8
+raw Guava 7,Fruit,59,0.719
+organic Nga Shwe Chauk Kyaw 8,Seafood,240,2.283
+organic Carrot 9,Vegetables,45,0.331
+roasted Coconut 10,Fruit,322,1.226
+roasted Chocolate 11,Other,495,5.392
+roasted Butter 12,Dairy,758,10.941
+frozen Khayan Thi Hnut 13,Vegetables,96,0.514
+fresh Crab 14,Seafood,103,10.372
+raw Palata 15,Other,261,0.711
+frozen Tomato 16,Vegetables,18,1.587
+fresh Samosa Thoke 0,Other,224,0.658
+low fat Kyauk Kyaw 1,Other,104,0.339
+roasted Balachaung Kyaw 2,Other,282,1.411
+whole Prawn Curry 3,Seafood,139,2.68
+fresh Salad 4,Vegetables,37,0.597
+frozen Pasta 5,Grains,147,1.466
+low fat Strawberry 6,Fruit,33,0.725
+fresh Khayan Thi Hnut 7,Vegetables,101,0.677
+frozen Yogurt 8,Dairy,61,2.041
+wild Curry 9,Other,153,1.269
+full fat Khauk Swe Thoke 10,Other,238,0.66
+raw Squid 11,Seafood,88,4.537
+roasted Bazun Hnut 12,Seafood,146,2.121
+steamed Tofu Kyaw 13,Other,182,0.836
+full fat Apple 14,Fruit,45,0.348
+organic Curry 15,Other,131,1.655
+low fat Tofu 16,Other,73,0.866
+farm Strawberry 0,Fruit,33,0.768
+steamed Khayan Thi Hnut 1,Vegetables,87,0.518
+organic Palata 2,Other,256,0.61
+low fat Cheese 3,Dairy,420,9.816
+low fat Kyar San 4,Other,218,0.665
+whole Tofu Thoke 5,Other,128,0.845
+frozen Pork Curry 6,Meat,214,5.876
+low fat Let Thoke Sone 7,Other,155,0.523
+steamed E Kya Kway 8,Other,363,0.631
+smoked Kyauk Kyaw 9,Other,115,0.321
+lean Mango 10,Fruit,53,0.911
+steamed Yogurt 11,Dairy,57,1.988
+cooked Beef Curry 12,Meat,183,13.298
+lean Mont Pyar Thalet 13,Other,271,0.526
+roasted Lamb 14,Meat,324,45.419
+whole E Kya Kway 15,Other,287,0.701
+roasted Burger 16,Grains,283,3.093
+grilled Watermelon 0,Fruit,31,0.578
+fresh Dan Bauk 1,Other,185,0.985
+whole Prawn Curry 2,Seafood,117,2.435
+organic Chicken Curry 3,Meat,157,3.129
+steamed Kyay Oh 4,Other,184,0.871
+roasted Nga Baung Htoke 5,Seafood,179,1.784
+grilled Eggs 6,Meat,142,4.295
+wild Ohn No Khao Swe 7,Other,273,0.81
+frozen Salad 8,Vegetables,36,0.493
+whole Shan Noodles 9,Other,174,0.731
+raw Salmon 10,Seafood,200,5.309
+roasted Crab 11,Seafood,93,9.079
+whole Broccoli 12,Vegetables,29,0.411
+whole Avocado 13,Fruit,141,1.479
+whole Kyar San 14,Other,216,0.533
+steamed Coconut 15,Fruit,318,1.341
+farm Let Thoke Sone 16,Other,162,0.713
+organic Orange 0,Fruit,46,0.504
+steamed Apple 1,Fruit,52,0.394
+low fat Bread 2,Grains,259,1.264
+grilled Strawberry 3,Fruit,31,0.8
+whole Thagu Pyin 4,Other,225,0.58
+fresh Kyar San 5,Other,172,0.593
+cooked Htawbat Htamin 6,Grains,163,0.911
+full fat Mont Lin Ma Yar 7,Other,261,0.677
+frozen Samosa Thoke 8,Other,240,0.819
+low fat Bread 9,Grains,283,1.298
+grilled Beef 10,Meat,235,28.595
+fresh Cheese 11,Dairy,400,7.836
+frozen Mee Shay 12,Other,233,0.879
+frozen Noodles 13,Grains,136,1.283
+raw Mee Shay 14,Other,190,0.919
+frozen Khayan Thi Hnut 15,Vegetables,96,0.48
+organic Khayan Thi Hnut 16,Vegetables,87,0.646
+fresh Fish Curry 0,Seafood,131,2.753
+steamed Mala Hin 1,Other,172,1.118
+roasted Kyauk Kyaw 2,Other,105,0.461
+farm Bazun Hnut 3,Seafood,130,2.945
+grilled Tofu Nway 4,Other,112,0.676
+frozen Cabbage 5,Vegetables,26,0.378
+roasted Salmon 6,Seafood,212,4.465
+full fat Mee Shay 7,Other,191,0.954
+cooked Mango 8,Fruit,53,0.892
+steamed Wet Thar Dote Htoe 9,Meat,311,6.487
+low fat Wet Thar Dote Htoe 10,Meat,302,5.569
+cooked Pineapple 11,Fruit,53,0.638
+grilled Curry 12,Other,133,1.492
+wild Fish Curry 13,Seafood,124,2.71
+wild Tofu Nway 14,Other,101,0.734
+grilled Gyin Thoke 15,Other,131,0.589
+lean Curry 16,Other,156,1.475
+raw Milk 0,Dairy,47,1.19
+organic Salad 1,Vegetables,31,0.507
+frozen Duck 2,Meat,302,4.849
+fresh Khayan Thi Hnut 3,Vegetables,84,0.713
+farm Beef Curry 4,Meat,178,11.264
+low fat Kyay Oh 5,Other,188,0.825
+fresh Curry 6,Other,156,1.339
+roasted Pork Curry 7,Meat,209,5.157
+roasted Balachaung Kyaw 8,Other,304,1.193
+low fat Mont Let Saung 9,Other,182,0.51
+smoked Dan Bauk 10,Other,214,1.391
+whole Tomato 11,Vegetables,20,1.247
+smoked Mushroom 12,Vegetables,24,0.819
+smoked Onion 13,Vegetables,39,0.347
+low fat Sausage 14,Meat,304,6.983
+wild Salmon 15,Seafood,221,6.274
+whole Lamb 16,Meat,271,31.842
+steamed Potato 0,Vegetables,68,0.271
+lean Shrimp 1,Seafood,101,2.442
+grilled Potato 2,Vegetables,69,0.294
+cooked Sausage 3,Meat,283,9.345
+farm Mohinga 4,Other,100,0.687
+farm Dan Bauk 5,Other,199,0.962
+cooked Bazun Hnut 6,Seafood,171,2.331
+smoked Mee Shay 7,Other,208,0.733
+steamed Wet Thar Dote Htoe 8,Meat,294,6.719
+farm Htamin Kyaw 9,Grains,248,0.935
+low fat Eggs 10,Meat,154,3.917
+cooked Tofu Nway 11,Other,89,0.648
+wild Gyin Thoke 12,Other,110,0.471
+fresh Lettuce 13,Vegetables,15,0.527
+lean Fish Curry 14,Seafood,152,2.767
+fresh Squid 15,Seafood,81,4.559
+roasted Tofu Nway 16,Other,114,0.952
+lean Laphet Thokel 0,Other,249,0.521
+fresh Chicken Curry 1,Meat,202,3.305
+low fat Duck 2,Meat,373,5.213
+fresh Mushroom 3,Vegetables,21,0.941
+wild Samosa Thoke 4,Other,265,0.709
+low fat Kyay Oh 5,Other,207,1.009
+whole Papaya 6,Fruit,47,0.713
+low fat Nan Gyi Thoke 7,Other,246,0.599
+steamed Thagu Pyin 8,Other,175,0.442
+wild Shwe Yin Aye 9,Other,151,0.467
+full fat Thagu Pyin 10,Other,193,0.401
+farm Pone Yay Gyi 11,Other,103,0.696
+low fat Htamane 12,Other,286,0.7
+whole Squid 13,Seafood,101,3.663
+fresh Palata 14,Other,329,0.645
+smoked Sanwin Makin 15,Other,309,0.767
+fresh Banana 16,Fruit,97,0.603
+roasted Guava 0,Fruit,75,0.593
+roasted Balachaung Kyaw 1,Other,313,1.16
+farm Palata 2,Other,317,0.629
+full fat Chicken 3,Meat,223,8.264
+steamed Curry 4,Other,150,1.549
+raw Mont Kywe The 5,Other,278,0.526
+low fat Shwe Yin Aye 6,Other,164,0.475
+steamed Htamin Kyaw 7,Grains,188,0.904
+fresh Sanwin Makin 8,Other,277,0.689
+whole Tofu Thoke 9,Other,134,0.657
+raw Cabbage 10,Vegetables,26,0.473
+smoked Burger 11,Grains,277,3.695
+cooked Salad 12,Vegetables,32,0.631
+organic Si Htamin 13,Grains,206,0.867
+wild Lettuce 14,Vegetables,14,0.683
+smoked Guava 15,Fruit,72,0.645
+cooked Yogurt 16,Dairy,60,2.033
+whole Bread 0,Grains,266,1.044
+raw Palata 1,Other,286,0.815
+lean Butter 2,Dairy,643,9.773
+full fat Crab 3,Seafood,109,10.454
+wild Fish Curry 4,Seafood,141,2.551
+full fat Wet Thar Dote Htoe 5,Meat,248,5.905
+organic Salad 6,Vegetables,38,0.702
+grilled Mont Lin Ma Yar 7,Other,226,0.567
+farm Kyay Oh 8,Other,206,0.908
+whole Carrot 9,Vegetables,44,0.243
+lean Chicken 10,Meat,212,7.436
+lean Tofu Thoke 11,Other,132,0.707
+raw Milk 12,Dairy,44,1.448
+fresh Salad 13,Vegetables,38,0.662
+lean Corn 14,Grains,76,0.67
+steamed Chicken Curry 15,Meat,156,2.966
+fresh Watermelon 16,Fruit,26,0.534
+organic Wet Thar Dote Htoe 0,Meat,304,7.008
+steamed Tuna 1,Seafood,148,3.933
+fresh Cucumber 2,Vegetables,14,0.569
+steamed Avocado 3,Fruit,153,1.296
+full fat Nga Pi Yay 4,Other,96,0.897
+organic Mont Kywe The 5,Other,220,0.516
+cooked Bread 6,Grains,243,0.964
+whole Papaya 7,Fruit,48,0.609
+organic Kyar Zan Thoke 8,Other,225,0.818
+frozen Mee Shay 9,Other,202,0.829
+roasted Kyay Oh 10,Other,205,0.785
+raw Onion 11,Vegetables,39,0.402
+organic Ohn No Khao Swe 12,Other,324,0.648
+organic Htamane 13,Other,282,0.599
+low fat Cabbage 14,Vegetables,23,0.436
+grilled Milk 15,Dairy,42,1.24
+steamed Dan Bauk 16,Other,225,1.29
+lean Kyay Oh 0,Other,183,0.825
+lean Nan Gyi Thoke 1,Other,244,0.811
+roasted Shwe Yin Aye 2,Other,144,0.403
+frozen Tofu Nway 3,Other,105,0.767
+roasted Pork Curry 4,Meat,232,4.238
+raw Laphet Thokel 5,Other,265,0.596
+farm Bazun Hnut 6,Seafood,168,2.169
+lean Cabbage 7,Vegetables,24,0.415
+organic Mohinga 8,Other,92,0.776
+smoked E Kya Kway 9,Other,345,0.664
+smoked Thagu Pyin 10,Other,215,0.56
+grilled Mohinga 11,Other,99,0.833
+frozen Mohinga 12,Other,100,0.687
+organic Dan Bauk 13,Other,186,1.195
+roasted Orange 14,Fruit,53,0.406
+fresh Bazun Hnut 15,Seafood,165,2.498
+whole Noodles 16,Grains,133,1.608
+smoked Lamb 0,Meat,305,32.703
+roasted Salad 1,Vegetables,38,0.664
+lean Htamane 2,Other,263,0.599
+smoked Nga Pi Yay 3,Other,91,1.124
+cooked Beef Curry 4,Meat,171,13.267
+farm Shan Noodles 5,Other,214,0.667
+wild Potato 6,Vegetables,74,0.295
+whole Pizza 7,Grains,271,2.288
+farm Guava 8,Fruit,72,0.598
+smoked Pork 9,Meat,258,11.94
+steamed Eggs 10,Meat,163,5.107
+cooked Tofu Kyaw 11,Other,184,0.891
+cooked Sausage 12,Meat,261,7.243
+raw Thagu Pyin 13,Other,207,0.471
+grilled Papaya 14,Fruit,37,0.622
+wild Beef 15,Meat,240,30.343
+fresh Sanwin Makin 16,Other,335,0.735
+organic Spinach 0,Vegetables,23,0.598
+grilled Ohn No Khao Swe 1,Other,260,0.628
+roasted Mango 2,Fruit,57,0.751
+organic Tofu Thoke 3,Other,155,0.677
+fresh Tofu 4,Other,77,0.815
+wild Mont Pyar Thalet 5,Other,283,0.604
+smoked Kyar San 6,Other,171,0.593
+grilled Pasta 7,Grains,126,1.339
+organic Mont Lone Yay Paw 8,Other,284,0.42
+lean Tofu Nway 9,Other,95,0.801
+roasted Si Htamin 10,Grains,190,1.046
+raw Cabbage 11,Vegetables,23,0.422
+organic Kyauk Kyaw 12,Other,132,0.406
+smoked Papaya 13,Fruit,37,0.719
+full fat Mohinga 14,Other,92,0.878
+low fat Cheese 15,Dairy,444,7.122
+smoked Carrot 16,Vegetables,36,0.336
+raw Shwe Yin Aye 0,Other,137,0.559
+wild Balachaung Kyaw 1,Other,263,1.346
+roasted Shan Noodles 2,Other,192,0.616
+smoked Mohinga 3,Other,104,0.785
+cooked Si Htamin 4,Grains,181,0.807
+cooked Mee Shay 5,Other,233,0.825
+roasted Apple 6,Fruit,59,0.439
+smoked Htamane 7,Other,317,0.608
+wild Let Thoke Sone 8,Other,195,0.584
+low fat Mont Kywe The 9,Other,260,0.504
+frozen Cabbage 10,Vegetables,22,0.344
+full fat Tofu Kyaw 11,Other,169,0.877
+wild Potato 12,Vegetables,85,0.248
+wild Tuna 13,Seafood,129,5.083
+whole Nga Shwe Chauk Kyaw 14,Seafood,232,2.081
+lean Mohinga 15,Other,88,0.701
+full fat Strawberry 16,Fruit,35,0.887
+raw Htoe Mont 0,Other,264,0.697
+whole Squid 1,Seafood,86,3.247
+roasted Avocado 2,Fruit,162,1.587
+low fat Corn 3,Grains,86,0.485
+grilled Milk 4,Dairy,43,1.491
+farm Ohn No Khao Swe 5,Other,288,0.744
+raw Cheese 6,Dairy,455,9.262
+lean Pork 7,Meat,214,13.126
+cooked Chicken 8,Meat,251,7.122
+farm Halawa 9,Other,353,0.799
+lean Cheese 10,Dairy,414,9.429
+grilled Potato 11,Vegetables,85,0.328
+low fat Nga Baung Htoke 12,Seafood,147,1.938
+organic Duck 13,Meat,304,6.534
+raw Kyay Oh 14,Other,167,0.932
+cooked Palata 15,Other,289,0.826
+cooked Potato 16,Vegetables,75,0.322
+farm Avocado 0,Fruit,174,1.287
+low fat Shwe Yin Aye 1,Other,144,0.462
+farm Nga Shwe Chauk Kyaw 2,Seafood,258,2.273
+full fat Mont Pyar Thalet 3,Other,328,0.646
+roasted Kyauk Kyaw 4,Other,111,0.408
+roasted Tomato 5,Vegetables,20,1.323
+organic Tofu Kyaw 6,Other,182,0.805
+raw Kyay Oh 7,Other,153,1.066
+smoked Watermelon 8,Fruit,26,0.565
+smoked Mango 9,Fruit,55,1.04
+roasted Kyay Oh 10,Other,170,1.012
+raw Nga Shwe Chauk Kyaw 11,Seafood,272,1.819
+wild Milk 12,Dairy,46,1.296
+raw Bazun Hnut 13,Seafood,169,2.333
+farm Nan Gyi Thoke 14,Other,248,0.588
+low fat Sausage 15,Meat,279,6.612
+steamed Kyar San 16,Other,214,0.611
+frozen Lettuce 0,Vegetables,16,0.663
+roasted Nga Shwe Chauk Kyaw 1,Seafood,226,1.955
+whole Nga Shwe Chauk Kyaw 2,Seafood,213,1.76
+grilled Tomato 3,Vegetables,18,1.182
+cooked Strawberry 4,Fruit,34,0.996
+full fat Balachaung Kyaw 5,Other,249,1.245
+full fat Ohn No Khao Swe 6,Other,340,0.686
+whole Bazun Hnut 7,Seafood,139,2.687
+full fat Lettuce 8,Vegetables,14,0.5
+whole Mushroom 9,Vegetables,21,0.951
+lean Mont Lone Yay Paw 10,Other,223,0.405
+roasted Htoe Mont 11,Other,279,0.535
+frozen Cheese 12,Dairy,366,9.184
+fresh Tofu 13,Other,74,0.972
+whole Grape 14,Fruit,60,0.663
+organic Mont Kywe The 15,Other,214,0.505
+farm Htawbat Htamin 16,Grains,214,1.018
+organic E Kya Kway 0,Other,294,0.529
+smoked Kyauk Kyaw 1,Other,112,0.399
+raw Beef 2,Meat,277,28.081
+low fat Papaya 3,Fruit,45,0.58
+full fat Ohn No Khao Swe 4,Other,268,0.641
+lean Grape 5,Fruit,71,0.814
+steamed Mushroom 6,Vegetables,23,0.983
+frozen Bread 7,Grains,236,1.022
+raw Tofu Thoke 8,Other,148,0.868
+raw Mee Shay 9,Other,225,0.722
+cooked Yogurt 10,Dairy,51,1.68
+frozen Mango 11,Fruit,67,1.079
+full fat Mont Let Saung 12,Other,185,0.55
+fresh Corn 13,Grains,80,0.629
+raw Guava 14,Fruit,71,0.512
+fresh Htoe Mont 15,Other,277,0.542
+frozen Nga Pi Yay 16,Other,102,1.151
+organic Beef 0,Meat,236,27.329
+smoked Duck 1,Meat,298,4.497
+frozen Beef 2,Meat,278,30.616
+grilled Nga Baung Htoke 3,Seafood,180,1.826
+steamed Grape 4,Fruit,76,0.819
+grilled Pork Curry 5,Meat,216,4.33
+frozen Bazun Hnut 6,Seafood,162,2.151
+roasted Mont Pyar Thalet 7,Other,316,0.493
+fresh Lamb 8,Meat,270,31.759
+whole Grape 9,Fruit,73,0.682
+fresh E Kya Kway 10,Other,314,0.717
+frozen Htoe Mont 11,Other,267,0.507
+wild Kyar Zan Thoke 12,Other,179,0.658
+wild Tuna 13,Seafood,123,5.103
+cooked Nga Baung Htoke 14,Seafood,175,2.051
+steamed Mont Pyar Thalet 15,Other,265,0.72
+cooked Rice 16,Grains,140,2.355
+lean Salad 0,Vegetables,38,0.642
+fresh Broccoli 1,Vegetables,32,0.477
+raw Chicken 2,Meat,230,8.084
+wild Butter 3,Dairy,679,8.927
+wild Dan Bauk 4,Other,223,1.19
+smoked Khayan Thi Hnut 5,Vegetables,93,0.481
+roasted Corn 6,Grains,89,0.589
+low fat Htamin Kyaw 7,Grains,247,1.119
+lean Beef 8,Meat,277,30.257
+grilled Papaya 9,Fruit,47,0.659
+steamed Pe Pyote 10,Other,154,0.48
+lean Salmon 11,Seafood,237,6.19
+fresh Cheese 12,Dairy,444,7.354
+raw Halawa 13,Other,327,0.881
+whole Balachaung Kyaw 14,Other,248,1.196
+low fat Shan Noodles 15,Other,207,0.647
+steamed Tofu Kyaw 16,Other,160,0.96
+cooked Mushroom 0,Vegetables,20,0.978
+frozen Chocolate 1,Other,508,5.201
+full fat Cheese 2,Dairy,393,8.052
+raw Shrimp 3,Seafood,103,2.512
+grilled Chicken Curry 4,Meat,206,3.747
+roasted Nga Shwe Chauk Kyaw 5,Seafood,266,2.345
+roasted Fish Curry 6,Seafood,146,2.084
+raw Htamane 7,Other,245,0.672
+whole Guava 8,Fruit,78,0.644
+wild Guava 9,Fruit,63,0.583
+fresh Mont Kywe The 10,Other,254,0.583
+organic Chicken Curry 11,Meat,181,3.378
+roasted Htamane 12,Other,299,0.675
+smoked Onion 13,Vegetables,41,0.443
+organic Pasta 14,Grains,140,1.379
+whole Kyauk Kyaw 15,Other,132,0.327
+farm Kyar San 16,Other,212,0.555
+frozen Kyar Zan Thoke 0,Other,215,0.686
+grilled Grape 1,Fruit,79,0.804
+lean Shrimp 2,Seafood,90,3.296
+smoked Htamin Thoke 3,Other,222,0.59
+fresh Prawn Curry 4,Seafood,111,2.54
+roasted Tofu 5,Other,75,1.077
+low fat Mont Pyar Thalet 6,Other,299,0.597
+wild Gyin Thoke 7,Other,137,0.472
+low fat Tofu Nway 8,Other,105,0.897
+whole Cheese 9,Dairy,358,7.449
+low fat Pasta 10,Grains,149,1.601
+frozen Tuna 11,Seafood,138,4.77
+wild Shan Noodles 12,Other,197,0.781
+organic Crab 13,Seafood,91,9.854
+raw Shwe Yin Aye 14,Other,128,0.433
+low fat Lamb 15,Meat,312,46.236
+fresh Shwe Yin Aye 16,Other,166,0.517
+smoked Squid 0,Seafood,94,4.534
+grilled Burger 1,Grains,251,3.683
+raw Kyar Zan Hin 2,Other,217,0.798
+steamed Bazun Hnut 3,Seafood,154,2.554
+fresh Coconut 4,Fruit,353,1.193
+low fat Thagu Pyin 5,Other,207,0.536
+lean Palata 6,Other,319,0.708
+steamed Nan Gyi Thoke 7,Other,208,0.578
+raw Nga Shwe Chauk Kyaw 8,Seafood,279,1.694
+roasted Gyin Thoke 9,Other,114,0.54
+whole Pasta 10,Grains,123,1.228
+frozen Cucumber 11,Vegetables,15,0.444
+grilled Tofu Kyaw 12,Other,203,1.027
+roasted Kyar Zan Hin 13,Other,188,0.807
+low fat Kyar Zan Thoke 14,Other,193,0.677
+roasted Tofu Nway 15,Other,107,0.895
+steamed Sausage 16,Meat,275,8.61
+roasted Cheese 0,Dairy,400,7.389
+steamed Sausage 1,Meat,300,8.939
+smoked E Kya Kway 2,Other,295,0.614
+grilled Pasta 3,Grains,146,1.32
+whole Sausage 4,Meat,331,9.262
+full fat Pizza 5,Grains,231,1.944
+lean Gyin Thoke 6,Other,106,0.445
+grilled Grape 7,Fruit,75,0.775
+farm Htawbat Htamin 8,Grains,193,1.043
+wild Tofu Thoke 9,Other,141,0.854
+fresh Mee Shay 10,Other,237,0.78
+wild Dan Bauk 11,Other,226,1.428
+steamed Kyauk Kyaw 12,Other,124,0.457
+wild Butter 13,Dairy,730,11.032
+roasted Tofu 14,Other,67,0.882
+whole Cabbage 15,Vegetables,27,0.433
+cooked Si Htamin 16,Grains,200,1.148
+roasted Lamb 0,Meat,282,43.979
+wild Chicken 1,Meat,218,8.196
+full fat Htawbat Htamin 2,Grains,162,1.021
+grilled Shwe Yin Aye 3,Other,140,0.434
+grilled Pineapple 4,Fruit,53,0.676
+roasted Khayan Thi Hnut 5,Vegetables,83,0.661
+raw Fish Curry 6,Seafood,152,2.138
+raw Nan Gyi Thoke 7,Other,248,0.811
+full fat Pork Curry 8,Meat,232,5.887
+whole Kyay Oh 9,Other,195,0.978
+organic Pork Curry 10,Meat,193,4.63
+whole Htawbat Htamin 11,Grains,186,0.862
+roasted Pizza 12,Grains,300,1.721
+fresh Mont Lone Yay Paw 13,Other,297,0.596
+farm Mont Pyar Thalet 14,Other,292,0.551
+farm Mohinga 15,Other,105,0.817
+low fat Guava 16,Fruit,73,0.698
+wild Bread 0,Grains,247,1.112
+low fat Duck 1,Meat,327,5.817
+steamed Beef Curry 2,Meat,217,12.73
+grilled Mala Hin 3,Other,190,1.113
+full fat Mohinga 4,Other,91,0.736
+cooked Pizza 5,Grains,253,2.18
+farm Bazun Hnut 6,Seafood,133,2.992
+lean Papaya 7,Fruit,38,0.612
+grilled Pork Curry 8,Meat,237,4.32
+farm Noodles 9,Grains,150,1.556
+wild Mango 10,Fruit,65,0.982
+organic Nga Pi Yay 11,Other,96,1.137
+roasted Grape 12,Fruit,69,0.595
+roasted Wet Thar Dote Htoe 13,Meat,317,5.877
+low fat Mont Lone Yay Paw 14,Other,221,0.468
+full fat Mango 15,Fruit,64,0.929
+farm Kyar Zan Hin 16,Other,215,0.746
+lean Khauk Swe Thoke 0,Other,220,0.731
+wild Kyauk Kyaw 1,Other,128,0.428
+raw Kyar Zan Hin 2,Other,191,0.629
+cooked Lettuce 3,Vegetables,15,0.677
+frozen Cabbage 4,Vegetables,22,0.434
+organic Ohn No Khao Swe 5,Other,263,0.679
+frozen Beef 6,Meat,229,22.443
+cooked Tofu Nway 7,Other,97,0.819
+raw Halawa 8,Other,389,0.827
+raw Pone Yay Gyi 9,Other,126,0.86
+low fat Palata 10,Other,343,0.791
+cooked Duck 11,Meat,299,5.965
+low fat Beef 12,Meat,251,27.315
+lean Tofu Thoke 13,Other,138,0.65
+cooked Sausage 14,Meat,289,9.446
+wild Htamin Thoke 15,Other,195,0.594
+smoked Mont Lone Yay Paw 16,Other,224,0.431
+smoked Mushroom 0,Vegetables,25,0.921
+fresh Palata 1,Other,326,0.6
+raw Thagu Pyin 2,Other,173,0.579
+lean Papaya 3,Fruit,39,0.658
+organic Rice 4,Grains,132,2.233
+raw Corn 5,Grains,86,0.554
+farm Samosa Thoke 6,Other,247,0.761
+wild Kyar Zan Thoke 7,Other,206,0.773
+roasted Nga Pi Yay 8,Other,89,0.98
+whole Samosa Thoke 9,Other,289,0.744
+roasted Gyin Thoke 10,Other,124,0.477
+grilled Laphet Thokel 11,Other,253,0.592
+low fat Kyay Oh 12,Other,168,0.752
+low fat Tofu 13,Other,65,1.052
+low fat Htawbat Htamin 14,Grains,179,0.952
+cooked Nga Shwe Chauk Kyaw 15,Seafood,219,2.364
+steamed Beef Curry 16,Meat,215,14.195
+lean Pork Curry 0,Meat,237,5.005
+organic Pasta 1,Grains,137,1.418
+smoked Pasta 2,Grains,142,1.257
+wild Mee Shay 3,Other,234,0.782
+steamed Prawn Curry 4,Seafood,123,3.107
+wild Palata 5,Other,339,0.655
+raw Shrimp 6,Seafood,85,3.033
+smoked Spinach 7,Vegetables,20,0.596
+whole Beef Curry 8,Meat,187,10.477
+organic Htawbat Htamin 9,Grains,170,1.063
+whole Tofu Nway 10,Other,87,0.948
+fresh Shrimp 11,Seafood,105,2.758
+grilled Yogurt 12,Dairy,53,2.083
+raw Grape 13,Fruit,78,0.812
+lean Burger 14,Grains,272,3.636
+frozen Mango 15,Fruit,60,0.902
+smoked Eggs 16,Meat,135,4.732
+organic Ohn No Khao Swe 0,Other,299,0.674
+farm Orange 1,Fruit,52,0.454
+roasted Thagu Pyin 2,Other,176,0.553
+full fat Balachaung Kyaw 3,Other,249,1.233
+organic Samosa Thoke 4,Other,287,0.8
+whole Kyauk Kyaw 5,Other,115,0.478
+lean Kyauk Kyaw 6,Other,121,0.388
+frozen Htoe Mont 7,Other,233,0.675
+smoked Gyin Thoke 8,Other,126,0.433
+farm Fries 9,Grains,351,1.091
+wild Watermelon 10,Fruit,32,0.6
+lean Khayan Thi Hnut 11,Vegetables,92,0.602
+whole Corn 12,Grains,92,0.615
+organic Guava 13,Fruit,66,0.51
+low fat Pork 14,Meat,246,10.941
+lean Shan Noodles 15,Other,196,0.828
+farm Potato 16,Vegetables,81,0.281
+full fat Grape 0,Fruit,73,0.636
+grilled Mont Pyar Thalet 1,Other,276,0.59
+grilled Khauk Swe Thoke 2,Other,197,0.861
+farm Nga Shwe Chauk Kyaw 3,Seafood,213,1.981
+roasted Bread 4,Grains,239,1.125
+low fat Mala Hin 5,Other,169,0.957
+full fat Milk 6,Dairy,47,1.379
+fresh Prawn Curry 7,Seafood,145,3.379
+roasted Kyay Oh 8,Other,160,1.07
+wild Spinach 9,Vegetables,24,0.477
+full fat Htawbat Htamin 10,Grains,201,0.723
+grilled Htamane 11,Other,317,0.587
+low fat Banana 12,Fruit,76,0.639
+grilled Mee Shay 13,Other,191,0.901
+smoked Khayan Thi Hnut 14,Vegetables,98,0.533
+grilled E Kya Kway 15,Other,276,0.598
+low fat Mee Shay 16,Other,217,0.642
+raw Pone Yay Gyi 0,Other,97,0.729
+frozen Nga Pi Yay 1,Other,81,0.878
+steamed Bazun Hnut 2,Seafood,158,2.603
+organic Salmon 3,Seafood,214,5.931
+smoked Beef 4,Meat,283,30.839
+low fat Pork Curry 5,Meat,239,4.384
+fresh Tofu Nway 6,Other,115,0.862
+steamed Prawn Curry 7,Seafood,120,3.072
+fresh Dan Bauk 8,Other,238,1.268
+fresh Balachaung Kyaw 9,Other,310,1.115
+smoked Ohn No Khao Swe 10,Other,266,0.705
+grilled E Kya Kway 11,Other,322,0.49
+lean Kyar Zan Thoke 12,Other,173,0.817
+frozen Prawn Curry 13,Seafood,123,2.87
+organic Broccoli 14,Vegetables,38,0.449
+lean Bazun Hnut 15,Seafood,172,2.424
+farm Salad 16,Vegetables,32,0.519
+organic Tomato 0,Vegetables,19,1.174
+raw Mont Lin Ma Yar 1,Other,262,0.622
+farm Khayan Thi Hnut 2,Vegetables,86,0.54
+frozen Butter 3,Dairy,661,10.3
+wild Burger 4,Grains,280,3.912
+full fat Salad 5,Vegetables,36,0.585
+roasted Yogurt 6,Dairy,58,1.53
+farm Fries 7,Grains,268,1.11
+organic Tofu Thoke 8,Other,152,0.66
+fresh Kyay Oh 9,Other,169,0.945
+organic Curry 10,Other,147,1.536
+wild Coconut 11,Fruit,341,1.006
+raw Wet Thar Dote Htoe 12,Meat,258,6.239
+steamed Mont Pyar Thalet 13,Other,247,0.572
+farm Nan Gyi Thoke 14,Other,228,0.588
+roasted Balachaung Kyaw 15,Other,304,1.178
+steamed Broccoli 16,Vegetables,31,0.336
+low fat Khauk Swe Thoke 0,Other,200,0.893
+farm Crab 1,Seafood,99,10.549
+grilled Watermelon 2,Fruit,29,0.545
+whole Kyay Oh 3,Other,166,1.007
+whole Fries 4,Grains,294,1.169
+full fat Balachaung Kyaw 5,Other,268,1.24
+full fat Beef Curry 6,Meat,179,11.854
+grilled Htamin Thoke 7,Other,187,0.832
+steamed Pork Curry 8,Meat,230,4.289
+cooked Mango 9,Fruit,66,0.921
+raw Burger 10,Grains,281,4.167
+farm Pone Yay Gyi 11,Other,100,0.662
+roasted Crab 12,Seafood,96,10.767
+steamed Htamane 13,Other,296,0.684
+grilled Mont Kywe The 14,Other,259,0.484
+organic Sausage 15,Meat,297,8.925
+frozen Corn 16,Grains,79,0.481
+low fat Banana 0,Fruit,82,0.735
+frozen Mango 1,Fruit,64,1.063
+full fat Broccoli 2,Vegetables,36,0.353
+wild Shrimp 3,Seafood,114,2.835
+grilled Salad 4,Vegetables,30,0.508
+frozen Coconut 5,Fruit,322,1.241
+grilled Si Htamin 6,Grains,173,0.812
+smoked Squid 7,Seafood,83,4.617
+whole Kyar Zan Thoke 8,Other,190,0.715
+lean Salmon 9,Seafood,178,6.141
+fresh Yogurt 10,Dairy,65,1.539
+full fat Balachaung Kyaw 11,Other,312,1.122
+smoked Tuna 12,Seafood,130,4.265
+roasted Mushroom 13,Vegetables,20,1.011
+farm Gyin Thoke 14,Other,118,0.542
+whole Chicken 15,Meat,266,5.881
+lean Crab 16,Seafood,98,10.777
+steamed Potato 0,Vegetables,75,0.316
+full fat Corn 1,Grains,89,0.525
+smoked Prawn Curry 2,Seafood,141,2.793
+roasted Burger 3,Grains,321,4.022
+steamed Chicken Curry 4,Meat,201,3.093
+full fat Milk 5,Dairy,42,1.385
+whole Curry 6,Other,140,1.651
+full fat Nga Shwe Chauk Kyaw 7,Seafood,251,1.999
+whole Htamane 8,Other,265,0.57
+frozen Tofu Thoke 9,Other,149,0.798
+steamed Pineapple 10,Fruit,49,0.818
+roasted Sanwin Makin 11,Other,267,0.621
+frozen Squid 12,Seafood,102,3.833
+raw Tomato 13,Vegetables,20,1.44
+smoked Mushroom 14,Vegetables,22,0.854
+smoked Milk 15,Dairy,41,1.223
+fresh Sanwin Makin 16,Other,307,0.734
+frozen Nan Gyi Thoke 0,Other,218,0.675
+grilled E Kya Kway 1,Other,298,0.486
+lean Kyay Oh 2,Other,167,0.747
+smoked Milk 3,Dairy,46,1.307
+organic Nga Shwe Chauk Kyaw 4,Seafood,271,2.341
+organic Yogurt 5,Dairy,51,1.468
+grilled Squid 6,Seafood,84,3.727
+low fat Guava 7,Fruit,74,0.644
+lean Avocado 8,Fruit,170,1.799
+low fat Wet Thar Dote Htoe 9,Meat,300,6.99
+full fat Bread 10,Grains,249,1.242
+raw Kyauk Kyaw 11,Other,136,0.451
+roasted Wet Thar Dote Htoe 12,Meat,239,6.37
+whole Si Htamin 13,Grains,222,0.891
+low fat Kyar Zan Thoke 14,Other,183,0.625
+full fat Thagu Pyin 15,Other,203,0.494
+grilled Htamane 16,Other,305,0.555
+raw Crab 0,Seafood,105,10.792
+frozen Tuna 1,Seafood,130,4.605
+whole Mushroom 2,Vegetables,23,0.851
+fresh Bazun Hnut 3,Seafood,150,2.659
+grilled Onion 4,Vegetables,37,0.388
+raw Wet Thar Dote Htoe 5,Meat,302,6.457
+grilled Guava 6,Fruit,70,0.616
+farm Pizza 7,Grains,237,2.382
+steamed Broccoli 8,Vegetables,35,0.416
+steamed Htamin Thoke 9,Other,222,0.834
+raw Tuna 10,Seafood,115,4.296
+organic Shwe Yin Aye 11,Other,142,0.592
+farm Pone Yay Gyi 12,Other,104,0.695
+cooked Tofu Nway 13,Other,90,0.904
+frozen Htamin Thoke 14,Other,172,0.616
+smoked Chocolate 15,Other,498,4.582
+organic Fish Curry 16,Seafood,138,2.369
+whole Bread 0,Grains,251,1.28
+whole Laphet Thokel 1,Other,287,0.426
+frozen Kyar San 2,Other,215,0.573
+whole Tuna 3,Seafood,147,4.158
+roasted Mee Shay 4,Other,208,0.833
+steamed Tomato 5,Vegetables,16,1.521
+smoked Dan Bauk 6,Other,191,1.436
+organic Samosa Thoke 7,Other,285,0.834
+cooked Strawberry 8,Fruit,30,0.925
+frozen Palata 9,Other,297,0.571
+smoked Cheese 10,Dairy,420,9.924
+low fat Cucumber 11,Vegetables,18,0.558
+steamed Laphet Thokel 12,Other,274,0.57
+lean Kyar San 13,Other,181,0.628
+frozen Shan Noodles 14,Other,183,0.745
+steamed Mala Hin 15,Other,149,1.079
+lean Corn 16,Grains,96,0.518
+cooked Khayan Thi Hnut 0,Vegetables,84,0.7
+low fat Mala Hin 1,Other,181,0.887
+raw E Kya Kway 2,Other,367,0.613
+organic Mushroom 3,Vegetables,24,1.002
+grilled Halawa 4,Other,341,0.693
+cooked Tuna 5,Seafood,114,3.648
+low fat Pone Yay Gyi 6,Other,116,0.788
+low fat Carrot 7,Vegetables,40,0.263
+fresh Pizza 8,Grains,246,2.167
+grilled Pork 9,Meat,254,11.828
+organic Htamane 10,Other,245,0.638
+frozen Kyar Zan Hin 11,Other,169,0.79
+whole Sausage 12,Meat,332,8.342
+smoked Salmon 13,Seafood,185,5.922
+organic Tofu 14,Other,80,0.804
+whole Pineapple 15,Fruit,49,0.61
+fresh Kyar Zan Hin 16,Other,212,0.709
+low fat Kyay Oh 0,Other,156,0.949
+roasted Pork Curry 1,Meat,231,5.32
+raw Butter 2,Dairy,758,10.754
+fresh Khauk Swe Thoke 3,Other,199,0.761
+farm Squid 4,Seafood,85,4.654
+organic Squid 5,Seafood,79,3.245
+grilled Bread 6,Grains,290,1.179
+lean Curry 7,Other,159,1.258
+whole Mont Let Saung 8,Other,192,0.409
+organic Chicken Curry 9,Meat,197,3.252
+lean Khayan Thi Hnut 10,Vegetables,93,0.704
+raw Laphet Thokel 11,Other,222,0.443
+grilled Onion 12,Vegetables,36,0.384
+fresh Potato 13,Vegetables,74,0.295
+roasted Curry 14,Other,153,1.59
+fresh Mushroom 15,Vegetables,19,0.887
+full fat Guava 16,Fruit,70,0.716
+low fat Butter 0,Dairy,725,13.158
+whole Mont Kywe The 1,Other,231,0.419
+roasted Lettuce 2,Vegetables,16,0.643
+low fat Htawbat Htamin 3,Grains,169,0.783
+farm Si Htamin 4,Grains,211,1.191
+frozen Mont Let Saung 5,Other,157,0.404
+frozen Sanwin Makin 6,Other,299,0.739
+cooked Orange 7,Fruit,48,0.598
+fresh Orange 8,Fruit,49,0.579
+lean Tomato 9,Vegetables,19,1.544
+organic Gyin Thoke 10,Other,104,0.475
+lean Coconut 11,Fruit,317,1.058
+lean Pizza 12,Grains,300,2.078
+low fat Kyay Oh 13,Other,200,0.768
+roasted Potato 14,Vegetables,84,0.245
+roasted Kyar San 15,Other,219,0.66
+wild Orange 16,Fruit,50,0.469
+cooked Tuna 0,Seafood,114,5.252
+full fat Strawberry 1,Fruit,34,0.979
+wild Htamin Thoke 2,Other,193,0.65
+roasted Kyay Oh 3,Other,153,1.033
+lean Curry 4,Other,121,1.795
+whole Tuna 5,Seafood,116,4.667
+lean Tuna 6,Seafood,132,4.367
+smoked Htamane 7,Other,252,0.527
+whole Nan Gyi Thoke 8,Other,227,0.645
+frozen Mont Lone Yay Paw 9,Other,296,0.44
+frozen Kyauk Kyaw 10,Other,105,0.476
+raw Laphet Thokel 11,Other,225,0.488
+steamed Nga Pi Yay 12,Other,96,1.104
+fresh Mont Lin Ma Yar 13,Other,259,0.583
+full fat Milk 14,Dairy,47,1.196
+whole Prawn Curry 15,Seafood,132,2.611
+frozen Spinach 16,Vegetables,22,0.457
+steamed Htoe Mont 0,Other,268,0.56
+frozen Kyar Zan Hin 1,Other,173,0.817
+fresh Rice 2,Grains,144,2.949
+frozen Mushroom 3,Vegetables,21,0.966
+low fat Laphet Thokel 4,Other,240,0.498
+steamed Nga Shwe Chauk Kyaw 5,Seafood,218,2.308
+raw Chicken 6,Meat,270,5.968
+raw Si Htamin 7,Grains,227,1.109
+low fat Wet Thar Dote Htoe 8,Meat,267,6.502
+low fat Pone Yay Gyi 9,Other,106,0.658
+farm Chocolate 10,Other,534,4.494
+fresh Mont Lin Ma Yar 11,Other,270,0.567
+roasted Mee Shay 12,Other,180,0.853
+smoked Duck 13,Meat,348,6.477
+smoked Duck 14,Meat,311,5.672
+wild Mont Pyar Thalet 15,Other,261,0.508
+roasted Cheese 16,Dairy,428,8.107
+steamed Mee Shay 0,Other,240,0.666
+farm Crab 1,Seafood,95,11.319
+low fat Watermelon 2,Fruit,28,0.594
+farm Mont Pyar Thalet 3,Other,280,0.554
+full fat Ohn No Khao Swe 4,Other,334,0.764
+organic Cheese 5,Dairy,418,9.441
+wild Cucumber 6,Vegetables,14,0.55
+raw Nga Baung Htoke 7,Seafood,170,1.605
+wild Tofu 8,Other,76,0.839
+low fat Halawa 9,Other,341,0.773
+low fat Papaya 10,Fruit,42,0.522
+low fat Shrimp 11,Seafood,88,2.984
+organic Nga Pi Yay 12,Other,89,1.126
+lean Shrimp 13,Seafood,86,2.619
+lean Si Htamin 14,Grains,186,1.161
+frozen Ohn No Khao Swe 15,Other,311,0.735
+whole Pone Yay Gyi 16,Other,96,0.667
+smoked Chicken 0,Meat,208,5.602
+frozen Mango 1,Fruit,60,0.994
+fresh Bread 2,Grains,246,1.3
+steamed Mont Let Saung 3,Other,196,0.408
+cooked Apple 4,Fruit,57,0.38
+full fat Pork Curry 5,Meat,205,4.972
+grilled Wet Thar Dote Htoe 6,Meat,289,5.608
+farm Tofu Kyaw 7,Other,172,0.833
+grilled Mango 8,Fruit,63,0.856
+grilled Fries 9,Grains,347,1.347
+frozen Rice 10,Grains,144,2.594
+fresh Pork 11,Meat,249,13.771
+low fat Avocado 12,Fruit,172,1.349
+steamed Samosa Thoke 13,Other,275,0.918
+raw Chicken Curry 14,Meat,189,2.804
+wild Pone Yay Gyi 15,Other,104,0.843
+full fat Corn 16,Grains,92,0.643
+steamed Orange 0,Fruit,47,0.548
+grilled Milk 1,Dairy,41,1.524
+roasted Shwe Yin Aye 2,Other,166,0.581
+raw Htamin Kyaw 3,Grains,206,0.878
+wild Duck 4,Meat,339,5.658
+cooked Kyar Zan Hin 5,Other,163,0.699
+smoked Cheese 6,Dairy,442,10.187
+whole Htamane 7,Other,313,0.709
+roasted Mont Lin Ma Yar 8,Other,243,0.538
+full fat Tofu 9,Other,86,1.08
+raw Butter 10,Dairy,823,8.929
+farm Lettuce 11,Vegetables,14,0.547
+smoked Kyar Zan Thoke 12,Other,210,0.826
+organic Mont Let Saung 13,Other,189,0.585
+low fat Pone Yay Gyi 14,Other,110,0.895
+wild Broccoli 15,Vegetables,31,0.412
+organic Khauk Swe Thoke 16,Other,240,0.761
+low fat Kyar Zan Hin 0,Other,203,0.667
+full fat Nga Shwe Chauk Kyaw 1,Seafood,255,2.285
+lean Orange 2,Fruit,44,0.458
+organic Eggs 3,Meat,148,4.977
+low fat Crab 4,Seafood,110,10.291
+wild Beef 5,Meat,236,25.706
+fresh Bazun Hnut 6,Seafood,141,2.59
+wild Crab 7,Seafood,94,9.695
+grilled Htawbat Htamin 8,Grains,207,1.056
+cooked Beef 9,Meat,262,27.98
+raw Butter 10,Dairy,611,12.55
+whole Potato 11,Vegetables,84,0.276
+frozen Banana 12,Fruit,94,0.601
+whole Papaya 13,Fruit,46,0.684
+fresh Mala Hin 14,Other,175,0.924
+organic Tofu Thoke 15,Other,130,0.911
+frozen Mont Lone Yay Paw 16,Other,270,0.443
+low fat Coconut 0,Fruit,404,0.988
+whole Broccoli 1,Vegetables,37,0.354
+farm Htamin Kyaw 2,Grains,240,1.08
+farm Burger 3,Grains,327,3.051
+low fat Palata 4,Other,290,0.836
+farm Mont Pyar Thalet 5,Other,320,0.718
+raw Pe Pyote 6,Other,152,0.536
+full fat Cucumber 7,Vegetables,15,0.414
+smoked Htamin Kyaw 8,Grains,206,1.169
+wild Mala Hin 9,Other,172,0.839
+full fat Lettuce 10,Vegetables,16,0.688
+wild Burger 11,Grains,333,3.226
+whole Balachaung Kyaw 12,Other,286,1.172
+smoked Mont Lin Ma Yar 13,Other,269,0.53
+lean Nga Baung Htoke 14,Seafood,171,1.607
+wild Kyar Zan Thoke 15,Other,205,0.75
+raw Duck 16,Meat,383,5.34
+farm Tofu 0,Other,66,0.942
+whole Shwe Yin Aye 1,Other,170,0.423
+roasted Chicken Curry 2,Meat,171,3.407
+roasted Lamb 3,Meat,314,35.022
+lean Chicken 4,Meat,232,6.355
+whole Khauk Swe Thoke 5,Other,241,0.76
+full fat Tofu Thoke 6,Other,147,0.669
+wild Htamane 7,Other,307,0.572
+roasted Khayan Thi Hnut 8,Vegetables,89,0.483
+organic Eggs 9,Meat,137,5.072
+lean Chicken Curry 10,Meat,154,3.602
+frozen Mont Lone Yay Paw 11,Other,242,0.549
+whole Thagu Pyin 12,Other,193,0.6
+raw Mala Hin 13,Other,160,0.85
+organic Lettuce 14,Vegetables,16,0.687
+whole Prawn Curry 15,Seafood,126,3.241
+cooked Laphet Thokel 16,Other,274,0.557
+frozen Fish Curry 0,Seafood,122,2.837
+low fat Prawn Curry 1,Seafood,142,3.182
+full fat Wet Thar Dote Htoe 2,Meat,255,6.381
+whole Chicken 3,Meat,265,7.439
+cooked Rice 4,Grains,128,2.499
+whole Corn 5,Grains,88,0.637
+cooked Cheese 6,Dairy,373,9.36
+organic Milk 7,Dairy,42,1.229
+whole Beef Curry 8,Meat,195,14.137
+lean Rice 9,Grains,122,3.182
+farm Pork Curry 10,Meat,239,5.318
+whole Kyay Oh 11,Other,184,0.97
+farm Pork Curry 12,Meat,252,4.704
+cooked Prawn Curry 13,Seafood,119,2.519
+lean Corn 14,Grains,74,0.514
+whole Apple 15,Fruit,54,0.355
+smoked Onion 16,Vegetables,36,0.42
+cooked Salad 0,Vegetables,32,0.572
+raw Sausage 1,Meat,297,9.423
+raw Tofu Nway 2,Other,113,0.686
+organic Tuna 3,Seafood,137,4.085
+low fat Pone Yay Gyi 4,Other,115,0.869
+roasted Mont Kywe The 5,Other,261,0.502
+raw Sausage 6,Meat,330,7.412
+raw Kyauk Kyaw 7,Other,116,0.474
+organic Strawberry 8,Fruit,30,0.911
+cooked Tofu Kyaw 9,Other,175,0.839
+grilled Cheese 10,Dairy,451,9.445
+wild Duck 11,Meat,367,5.002
+raw Yogurt 12,Dairy,67,1.6
+full fat Butter 13,Dairy,809,9.573
+farm Htamin Kyaw 14,Grains,207,1.129
+organic Palata 15,Other,303,0.756
+cooked Papaya 16,Fruit,40,0.504
+whole Burger 0,Grains,279,3.853
+grilled Shrimp 1,Seafood,108,3.213
+cooked Kyauk Kyaw 2,Other,122,0.461
+frozen Mohinga 3,Other,103,0.723
+cooked Tofu Kyaw 4,Other,192,0.957
+raw Duck 5,Meat,344,4.988
+roasted Kyar Zan Thoke 6,Other,228,0.758
+roasted Strawberry 7,Fruit,33,0.974
+frozen Shrimp 8,Seafood,113,3.358
+smoked Nga Pi Yay 9,Other,84,0.971
+farm Kyar Zan Hin 10,Other,214,0.624
+wild Pone Yay Gyi 11,Other,96,0.738
+grilled Htawbat Htamin 12,Grains,210,0.948
+low fat Salad 13,Vegetables,32,0.502
+fresh Mont Lone Yay Paw 14,Other,228,0.457
+full fat E Kya Kway 15,Other,356,0.711
+roasted Nan Gyi Thoke 16,Other,221,0.765
+frozen Mont Lin Ma Yar 0,Other,241,0.72
+low fat Prawn Curry 1,Seafood,115,2.417
+farm Crab 2,Seafood,107,8.029
+low fat Nan Gyi Thoke 3,Other,222,0.657
+roasted Bazun Hnut 4,Seafood,170,2.823
+roasted Fish Curry 5,Seafood,145,2.607
+roasted Tofu 6,Other,86,1.105
+whole Banana 7,Fruit,78,0.795
+grilled Chicken Curry 8,Meat,204,3.392
+whole Spinach 9,Vegetables,22,0.423
+lean Tofu Nway 10,Other,110,0.912
+smoked Chicken 11,Meat,225,6.33
+fresh Apple 12,Fruit,56,0.411
+farm Apple 13,Fruit,49,0.469
+cooked Nga Shwe Chauk Kyaw 14,Seafood,274,1.628
+farm Htamane 15,Other,290,0.597
+fresh Onion 16,Vegetables,41,0.373
+organic Onion 0,Vegetables,34,0.462
+raw Shrimp 1,Seafood,95,2.522
+lean Palata 2,Other,263,0.704
+raw Lamb 3,Meat,261,38.804
+full fat Lamb 4,Meat,308,34.727
+grilled Laphet Thokel 5,Other,235,0.486
+cooked Shrimp 6,Seafood,108,2.53
+roasted Kyay Oh 7,Other,198,0.778
+low fat Onion 8,Vegetables,39,0.377
+lean Mee Shay 9,Other,185,0.731
+raw Pork 10,Meat,236,11.19
+whole Pizza 11,Grains,279,2.359
+smoked Mont Let Saung 12,Other,159,0.498
+full fat E Kya Kway 13,Other,337,0.511
+full fat Wet Thar Dote Htoe 14,Meat,304,5.76
+farm Kyar Zan Thoke 15,Other,215,0.791
+organic Beef 16,Meat,284,30.161
+whole Beef 0,Meat,238,21.747
+lean Tofu Kyaw 1,Other,156,1.019
+steamed Nan Gyi Thoke 2,Other,236,0.682
+smoked Coconut 3,Fruit,353,1.325
+steamed Strawberry 4,Fruit,29,0.904
+smoked Strawberry 5,Fruit,35,1.031
+lean Mala Hin 6,Other,178,0.972
+low fat Shwe Yin Aye 7,Other,163,0.421
+cooked Htamin Kyaw 8,Grains,227,0.875
+roasted Thagu Pyin 9,Other,208,0.446
+raw Beef 10,Meat,215,32.296
+raw Duck 11,Meat,288,4.839
+raw Burger 12,Grains,287,3.229
+lean Pone Yay Gyi 13,Other,101,0.776
+cooked Fries 14,Grains,305,0.985
+smoked Eggs 15,Meat,149,5.651
+raw Kyar Zan Hin 16,Other,176,0.811
+fresh Shrimp 0,Seafood,84,3.193
+lean Lettuce 1,Vegetables,14,0.547
+organic Htamin Thoke 2,Other,196,0.631
+grilled Palata 3,Other,285,0.591
+fresh Mont Let Saung 4,Other,190,0.554
+grilled Beef 5,Meat,240,30.348
+full fat Nga Baung Htoke 6,Seafood,164,2.084
+roasted Mango 7,Fruit,56,0.93
+farm Cheese 8,Dairy,355,8.94
+organic Htamin Thoke 9,Other,172,0.831
+wild Balachaung Kyaw 10,Other,254,1.298
+organic Yogurt 11,Dairy,67,1.886
+low fat Guava 12,Fruit,67,0.663
+low fat Prawn Curry 13,Seafood,116,2.553
+cooked Kyar San 14,Other,213,0.694
+wild Si Htamin 15,Grains,221,1.024
+farm Cucumber 16,Vegetables,15,0.526
+farm Chicken 0,Meat,234,6.853
+farm Fish Curry 1,Seafood,159,2.791
+steamed Tofu 2,Other,71,1.187
+fresh Coconut 3,Fruit,402,0.989
+lean Tofu Thoke 4,Other,150,0.767
+cooked Tofu Kyaw 5,Other,200,1.07
+frozen Tofu 6,Other,82,0.954
+raw Halawa 7,Other,340,0.727
+fresh Shrimp 8,Seafood,89,2.661
+fresh Mala Hin 9,Other,189,1.116
+cooked Dan Bauk 10,Other,223,1.212
+wild Guava 11,Fruit,62,0.65
+organic Pe Pyote 12,Other,144,0.409
+smoked Mango 13,Fruit,52,0.773
+farm Avocado 14,Fruit,142,1.724
+roasted Burger 15,Grains,337,4.185
+cooked Tuna 16,Seafood,117,4.768
+steamed Khayan Thi Hnut 0,Vegetables,103,0.558
+farm Mee Shay 1,Other,213,0.871
+farm Ohn No Khao Swe 2,Other,310,0.651
+roasted Fries 3,Grains,342,1.355
+low fat Banana 4,Fruit,101,0.609
+cooked Pasta 5,Grains,137,1.606
+steamed Halawa 6,Other,309,0.879
+roasted Spinach 7,Vegetables,21,0.525
+cooked Htamin Thoke 8,Other,182,0.684
+smoked Lettuce 9,Vegetables,14,0.631
+raw Wet Thar Dote Htoe 10,Meat,251,5.356
+raw Kyar Zan Thoke 11,Other,192,0.813
+frozen Cheese 12,Dairy,364,7.429
+lean Salmon 13,Seafood,212,6.358
+roasted Shrimp 14,Seafood,93,2.772
+wild Salmon 15,Seafood,201,5.633
+whole Curry 16,Other,122,1.347
+raw Nga Shwe Chauk Kyaw 0,Seafood,220,2.021
+full fat Htamin Kyaw 1,Grains,240,1.041
+raw Spinach 2,Vegetables,20,0.565
+wild Si Htamin 3,Grains,209,0.817
+full fat Strawberry 4,Fruit,28,0.771
+steamed Khayan Thi Hnut 5,Vegetables,77,0.712
+cooked Butter 6,Dairy,768,10.289
+organic Mee Shay 7,Other,191,0.794
+farm Mont Kywe The 8,Other,246,0.433
+frozen Broccoli 9,Vegetables,30,0.329
+smoked Tofu Thoke 10,Other,145,0.679
+organic Corn 11,Grains,87,0.505
+whole Kyar San 12,Other,170,0.534
+raw Orange 13,Fruit,45,0.471
+lean Papaya 14,Fruit,48,0.644
+farm Tofu Kyaw 15,Other,192,1.045
+whole Palata 16,Other,344,0.623
+grilled Papaya 0,Fruit,38,0.56
+farm Cabbage 1,Vegetables,28,0.334
+steamed Corn 2,Grains,77,0.583
+steamed Broccoli 3,Vegetables,31,0.388
+roasted Mont Let Saung 4,Other,169,0.564
+farm Cucumber 5,Vegetables,14,0.583
+grilled Mont Pyar Thalet 6,Other,328,0.675
+full fat Kyar Zan Hin 7,Other,166,0.561
+full fat Lamb 8,Meat,308,36.196
+frozen Chocolate 9,Other,582,5.571
+wild Mont Lin Ma Yar 10,Other,209,0.619
+smoked Htamin Kyaw 11,Grains,197,0.929
+whole Beef 12,Meat,270,25.408
+raw E Kya Kway 13,Other,318,0.713
+full fat Htamin Thoke 14,Other,208,0.599
+farm Balachaung Kyaw 15,Other,259,1.161
+cooked E Kya Kway 16,Other,323,0.608
+raw Orange 0,Fruit,41,0.543
+steamed Fish Curry 1,Seafood,152,2.811
+low fat Banana 2,Fruit,78,0.661
+wild Tuna 3,Seafood,113,4.605
+farm Pork 4,Meat,214,13.975
+wild Cabbage 5,Vegetables,28,0.445
+smoked Pork 6,Meat,239,13.609
+farm Pe Pyote 7,Other,180,0.448
+fresh Banana 8,Fruit,96,0.593
+low fat Mala Hin 9,Other,152,1.093
+raw Mala Hin 10,Other,163,1.081
+steamed Mont Pyar Thalet 11,Other,253,0.681
+fresh Sausage 12,Meat,269,6.852
+organic Strawberry 13,Fruit,27,1.019
+whole Kyar San 14,Other,216,0.593
+low fat Pork 15,Meat,244,14.154
+raw Shwe Yin Aye 16,Other,160,0.489
+low fat Nga Shwe Chauk Kyaw 0,Seafood,213,1.689
+farm Fries 1,Grains,325,1.25
+cooked Salmon 2,Seafood,187,5.176
+roasted Nan Gyi Thoke 3,Other,250,0.687
+wild Kyar Zan Hin 4,Other,176,0.72
+low fat Tomato 5,Vegetables,17,1.642
+organic Pineapple 6,Fruit,50,0.834
+low fat Beef 7,Meat,228,28.286
+raw Banana 8,Fruit,81,0.769
+steamed Htoe Mont 9,Other,298,0.676
+frozen Htamane 10,Other,264,0.634
+whole Spinach 11,Vegetables,20,0.474
+lean Nan Gyi Thoke 12,Other,205,0.589
+steamed Cabbage 13,Vegetables,27,0.374
+smoked Mango 14,Fruit,54,0.758
+steamed Apple 15,Fruit,44,0.466
+cooked Crab 16,Seafood,88,11.717
+smoked Mango 0,Fruit,53,0.925
+steamed Corn 1,Grains,99,0.596
+grilled Burger 2,Grains,259,3.232
+full fat Onion 3,Vegetables,37,0.384
+grilled Crab 4,Seafood,104,10.903
+low fat Beef 5,Meat,263,25.178
+cooked Bazun Hnut 6,Seafood,132,2.807
+fresh Lamb 7,Meat,302,37.161
+wild Thagu Pyin 8,Other,221,0.458
+roasted Lamb 9,Meat,291,45.009
+low fat Cheese 10,Dairy,370,7.533
+roasted Tofu Kyaw 11,Other,161,0.979
+cooked Nga Pi Yay 12,Other,103,1.043
+farm Pork Curry 13,Meat,238,4.895
+grilled Beef 14,Meat,234,28.333
+fresh Shan Noodles 15,Other,212,0.777
+lean Chocolate 16,Other,498,5.221
+whole Salad 0,Vegetables,36,0.719
+full fat Yogurt 1,Dairy,50,1.992
+cooked Tomato 2,Vegetables,20,1.567
+frozen Cheese 3,Dairy,353,7.867
+whole Coconut 4,Fruit,308,1.237
+organic Onion 5,Vegetables,35,0.434
+smoked Dan Bauk 6,Other,241,1.43
+farm Si Htamin 7,Grains,197,1.17
+steamed Chicken 8,Meat,238,6.523
+raw Papaya 9,Fruit,42,0.629
+whole Tofu Kyaw 10,Other,177,0.904
+grilled Gyin Thoke 11,Other,115,0.536
+frozen Nga Pi Yay 12,Other,84,1.15
+fresh Tofu Kyaw 13,Other,187,0.952
+full fat Bazun Hnut 14,Seafood,139,2.821
+whole Bread 15,Grains,293,1.008
+steamed Sausage 16,Meat,292,6.634
+wild Chocolate 0,Other,540,4.187
+frozen Htamane 1,Other,292,0.696
+organic Htamane 2,Other,245,0.656
+full fat Laphet Thokel 3,Other,245,0.48
+grilled Curry 4,Other,133,1.563
+low fat Apple 5,Fruit,56,0.338
+fresh Dan Bauk 6,Other,213,1.415
+roasted Duck 7,Meat,308,5.65
+full fat Khauk Swe Thoke 8,Other,222,0.94
+full fat Cabbage 9,Vegetables,24,0.396
+lean Burger 10,Grains,328,4.134
+raw Tofu Kyaw 11,Other,168,0.949
+whole Milk 12,Dairy,37,1.251
+wild Guava 13,Fruit,72,0.689
+lean Fish Curry 14,Seafood,147,2.259
+organic Burger 15,Grains,330,3.4
+smoked Wet Thar Dote Htoe 16,Meat,252,5.638
+frozen Kyar San 0,Other,199,0.645
+low fat Sausage 1,Meat,295,9.32
+raw Mont Lone Yay Paw 2,Other,285,0.512
+lean Khauk Swe Thoke 3,Other,201,0.854
+whole Let Thoke Sone 4,Other,170,0.717
+low fat Htamin Kyaw 5,Grains,241,1.093
+whole Bread 6,Grains,297,1.291
+wild E Kya Kway 7,Other,302,0.67
+raw Tofu Nway 8,Other,93,0.871
+wild Samosa Thoke 9,Other,288,0.843
+steamed Pone Yay Gyi 10,Other,97,0.71
+raw Crab 11,Seafood,103,11.098
+raw Khauk Swe Thoke 12,Other,210,0.707
+roasted Crab 13,Seafood,99,8.057
+fresh Cabbage 14,Vegetables,24,0.369
+low fat Chicken 15,Meat,239,8.277
+raw Ohn No Khao Swe 16,Other,287,0.792
+cooked Nan Gyi Thoke 0,Other,251,0.654
+frozen Salmon 1,Seafood,204,4.702
+whole Khauk Swe Thoke 2,Other,233,0.762
+low fat Mont Pyar Thalet 3,Other,306,0.632
+steamed Mala Hin 4,Other,192,1.162
+organic Yogurt 5,Dairy,64,1.515
+fresh Balachaung Kyaw 6,Other,290,1.157
+low fat E Kya Kway 7,Other,344,0.703
+roasted Yogurt 8,Dairy,58,1.858
+roasted Pizza 9,Grains,249,1.937
+full fat Banana 10,Fruit,88,0.667
+wild Squid 11,Seafood,91,3.399
+raw Htamane 12,Other,314,0.635
+low fat Kyauk Kyaw 13,Other,116,0.47
+lean Kyauk Kyaw 14,Other,120,0.363
+smoked Mont Pyar Thalet 15,Other,273,0.697
+roasted Kyar San 16,Other,184,0.696
+fresh Kyar San 0,Other,171,0.517
+wild Mushroom 1,Vegetables,24,1.128
+grilled Khauk Swe Thoke 2,Other,219,0.947
+lean Shan Noodles 3,Other,193,0.67
+roasted Let Thoke Sone 4,Other,174,0.492
+raw Mont Lone Yay Paw 5,Other,231,0.527
+whole Htamin Kyaw 6,Grains,214,0.927
+raw Sausage 7,Meat,277,8.672
+cooked Beef 8,Meat,221,27.831
+wild Laphet Thokel 9,Other,270,0.583
+whole Pe Pyote 10,Other,182,0.441
+fresh Cheese 11,Dairy,394,8.938
+whole Thagu Pyin 12,Other,172,0.542
+steamed Milk 13,Dairy,41,1.426
+frozen Beef 14,Meat,260,29.998
+lean Shrimp 15,Seafood,104,2.666
+cooked Crab 16,Seafood,107,10.905
+raw Kyauk Kyaw 0,Other,130,0.425
+organic Avocado 1,Fruit,181,1.576
+steamed Pone Yay Gyi 2,Other,122,0.675
+organic Khauk Swe Thoke 3,Other,203,0.73
+organic Shrimp 4,Seafood,86,3.414
+raw Tuna 5,Seafood,116,5.032
+organic Ohn No Khao Swe 6,Other,299,0.735
+roasted Tuna 7,Seafood,129,5.201
+farm Pone Yay Gyi 8,Other,108,0.692
+fresh Guava 9,Fruit,76,0.638
+steamed Khayan Thi Hnut 10,Vegetables,100,0.508
+grilled Carrot 11,Vegetables,41,0.314
+fresh Beef Curry 12,Meat,180,13.16
+lean Chicken 13,Meat,247,6.999
+cooked Pork Curry 14,Meat,237,4.433
+organic Cabbage 15,Vegetables,28,0.325
+lean Pork 16,Meat,212,12.92
+smoked Beef 0,Meat,233,23.752
+grilled Cheese 1,Dairy,427,9.017
+low fat Htamane 2,Other,306,0.585
+farm Mohinga 3,Other,91,0.695
+wild Tofu Kyaw 4,Other,201,0.821
+organic Laphet Thokel 5,Other,256,0.553
+whole Tomato 6,Vegetables,20,1.654
+raw Palata 7,Other,334,0.679
+smoked Nga Baung Htoke 8,Seafood,175,2.098
+raw Htamin Thoke 9,Other,196,0.719
+farm Mushroom 10,Vegetables,23,0.826
+farm Tofu 11,Other,65,1.005
+raw Thagu Pyin 12,Other,188,0.565
+cooked Nga Shwe Chauk Kyaw 13,Seafood,239,1.624
+full fat Shrimp 14,Seafood,94,3.349
+lean Onion 15,Vegetables,35,0.425
+whole Mushroom 16,Vegetables,24,0.849
+low fat Potato 0,Vegetables,66,0.279
+steamed Htamane 1,Other,305,0.696
+organic Htoe Mont 2,Other,261,0.624
+lean Fish Curry 3,Seafood,123,2.278
+farm Htamin Thoke 4,Other,218,0.748
+farm Mont Lone Yay Paw 5,Other,271,0.536
+grilled Shan Noodles 6,Other,208,0.615
+full fat Burger 7,Grains,294,2.866
+raw Avocado 8,Fruit,142,1.472
+grilled Khauk Swe Thoke 9,Other,236,0.716
+smoked Pasta 10,Grains,112,1.559
+fresh Mont Lone Yay Paw 11,Other,292,0.457
+fresh Mohinga 12,Other,112,0.934
+grilled Corn 13,Grains,90,0.497
+wild Yogurt 14,Dairy,64,1.961
+grilled Avocado 15,Fruit,172,1.44
+full fat Htoe Mont 16,Other,255,0.627
+smoked Laphet Thokel 0,Other,265,0.491
+farm Nga Shwe Chauk Kyaw 1,Seafood,222,1.899
+organic Gyin Thoke 2,Other,103,0.41
+whole Bread 3,Grains,234,1.022
+low fat Tofu Thoke 4,Other,137,0.694
+low fat Crab 5,Seafood,109,9.476
+fresh Prawn Curry 6,Seafood,147,3.442
+farm Grape 7,Fruit,75,0.591

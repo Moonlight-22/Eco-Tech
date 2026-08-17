@@ -1,0 +1,2644 @@
+{
+  "generated_at": "2026-08-16T14:04:19",
+  "model_path": "C:\\final\\PP\\code\\project_ecotech\\ecotech_backend\\models\\food_image_classifier_best.keras",
+  "model_output_classes": 54,
+  "class_names_used": [
+    "Apple",
+    "Avocado",
+    "Banana",
+    "Beef",
+    "Bread",
+    "Broccoli",
+    "Burger",
+    "Butter",
+    "Cabbage",
+    "Carrot",
+    "Cheese",
+    "Chicken",
+    "Chocolate",
+    "Coconut",
+    "Corn",
+    "Crab",
+    "Cucumber",
+    "Curry",
+    "Duck",
+    "Eggs",
+    "Fries",
+    "Grape",
+    "Guava",
+    "Kyar San",
+    "Lamb",
+    "Laphet Thokel",
+    "Lettuce",
+    "Mango",
+    "Milk",
+    "Mohinga",
+    "Mushroom",
+    "Noodles",
+    "Ohn No Khao Swe",
+    "Onion",
+    "Orange",
+    "Papaya",
+    "Pasta",
+    "Pineapple",
+    "Pizza",
+    "Pork",
+    "Potato",
+    "Rice",
+    "Salad",
+    "Salmon",
+    "Sausage",
+    "Shrimp",
+    "Spinach",
+    "Squid",
+    "Strawberry",
+    "Tofu",
+    "Tomato",
+    "Tuna",
+    "Watermelon",
+    "Yogurt"
+  ],
+  "split_ratio": {
+    "train": 0.7,
+    "prepare": 0.2,
+    "unseen": 0.1
+  },
+  "min_images_per_class": 5,
+  "classes_in_split": 54,
+  "split_summary": [
+    {
+      "food_name": "Rice",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Bread",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Pasta",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Noodles",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Pizza",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Corn",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Burger",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Fries",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Curry",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Salad",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Milk",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Cheese",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Yogurt",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Butter",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Eggs",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Chicken",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Beef",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Pork",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Duck",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Lamb",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Sausage",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Tofu",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Salmon",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Shrimp",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Crab",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Squid",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Tuna",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Apple",
+      "pool_kind": "non_aug",
+      "total_used": 32,
+      "train": 22,
+      "prepare": 6,
+      "unseen": 4,
+      "is_local": false
+    },
+    {
+      "food_name": "Banana",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Orange",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Mango",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Strawberry",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Watermelon",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Grape",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Pineapple",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Avocado",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Papaya",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Coconut",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Guava",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Tomato",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Potato",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Lettuce",
+      "pool_kind": "real",
+      "total_used": 20,
+      "train": 14,
+      "prepare": 4,
+      "unseen": 2,
+      "is_local": false
+    },
+    {
+      "food_name": "Broccoli",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Carrot",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Cucumber",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Onion",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Cabbage",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Mushroom",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Spinach",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Chocolate",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": false
+    },
+    {
+      "food_name": "Laphet Thokel",
+      "pool_kind": "real",
+      "total_used": 8,
+      "train": 6,
+      "prepare": 1,
+      "unseen": 1,
+      "is_local": true
+    },
+    {
+      "food_name": "Mohinga",
+      "pool_kind": "all",
+      "total_used": 100,
+      "train": 70,
+      "prepare": 20,
+      "unseen": 10,
+      "is_local": true
+    },
+    {
+      "food_name": "Ohn No Khao Swe",
+      "pool_kind": "real",
+      "total_used": 5,
+      "train": 3,
+      "prepare": 1,
+      "unseen": 1,
+      "is_local": true
+    },
+    {
+      "food_name": "Kyar San",
+      "pool_kind": "non_aug",
+      "total_used": 30,
+      "train": 21,
+      "prepare": 6,
+      "unseen": 3,
+      "is_local": true
+    }
+  ],
+  "local_foods_needing_images": [
+    "Nan Gyi Thoke",
+    "Shan Noodles",
+    "Kyay Oh",
+    "Samosa Thoke",
+    "Dan Bauk",
+    "Htamane",
+    "Shwe Yin Aye",
+    "Mont Lin Ma Yar",
+    "Palata",
+    "E Kya Kway",
+    "Nga Pi Yay",
+    "Chicken Curry",
+    "Pork Curry",
+    "Fish Curry",
+    "Prawn Curry",
+    "Beef Curry",
+    "Pe Pyote",
+    "Htoe Mont",
+    "Mont Kywe The",
+    "Mont Lone Yay Paw",
+    "Sanwin Makin",
+    "Thagu Pyin",
+    "Khauk Swe Thoke",
+    "Htamin Thoke",
+    "Let Thoke Sone",
+    "Gyin Thoke",
+    "Khayan Thi Hnut",
+    "Pone Yay Gyi",
+    "Nga Shwe Chauk Kyaw",
+    "Balachaung Kyaw",
+    "Mont Pyar Thalet",
+    "Mont Let Saung",
+    "Tofu Nway",
+    "Tofu Kyaw",
+    "Tofu Thoke",
+    "Mala Hin",
+    "Mee Shay",
+    "Kyar Zan Hin",
+    "Kyar Zan Thoke",
+    "Htamin Kyaw",
+    "Bazun Hnut",
+    "Nga Baung Htoke",
+    "Wet Thar Dote Htoe",
+    "Si Htamin",
+    "Htawbat Htamin",
+    "Halawa",
+    "Kyauk Kyaw"
+  ],
+  "metrics": {
+    "train": {
+      "accuracy_percent": 56.32,
+      "correct": 593,
+      "total": 1053,
+      "per_class": {
+        "Apple": {
+          "correct": 22,
+          "total": 22,
+          "accuracy": 100.0
+        },
+        "Avocado": {
+          "correct": 11,
+          "total": 21,
+          "accuracy": 52.38
+        },
+        "Banana": {
+          "correct": 12,
+          "total": 14,
+          "accuracy": 85.71
+        },
+        "Beef": {
+          "correct": 12,
+          "total": 14,
+          "accuracy": 85.71
+        },
+        "Bread": {
+          "correct": 14,
+          "total": 14,
+          "accuracy": 100.0
+        },
+        "Broccoli": {
+          "correct": 14,
+          "total": 21,
+          "accuracy": 66.67
+        },
+        "Burger": {
+          "correct": 3,
+          "total": 21,
+          "accuracy": 14.29
+        },
+        "Butter": {
+          "correct": 14,
+          "total": 21,
+          "accuracy": 66.67
+        },
+        "Cabbage": {
+          "correct": 16,
+          "total": 21,
+          "accuracy": 76.19
+        },
+        "Carrot": {
+          "correct": 7,
+          "total": 21,
+          "accuracy": 33.33
+        },
+        "Cheese": {
+          "correct": 11,
+          "total": 14,
+          "accuracy": 78.57
+        },
+        "Chicken": {
+          "correct": 9,
+          "total": 14,
+          "accuracy": 64.29
+        },
+        "Chocolate": {
+          "correct": 3,
+          "total": 21,
+          "accuracy": 14.29
+        },
+        "Coconut": {
+          "correct": 4,
+          "total": 21,
+          "accuracy": 19.05
+        },
+        "Corn": {
+          "correct": 16,
+          "total": 21,
+          "accuracy": 76.19
+        },
+        "Crab": {
+          "correct": 17,
+          "total": 21,
+          "accuracy": 80.95
+        },
+        "Cucumber": {
+          "correct": 3,
+          "total": 21,
+          "accuracy": 14.29
+        },
+        "Curry": {
+          "correct": 11,
+          "total": 21,
+          "accuracy": 52.38
+        },
+        "Duck": {
+          "correct": 6,
+          "total": 21,
+          "accuracy": 28.57
+        },
+        "Eggs": {
+          "correct": 7,
+          "total": 14,
+          "accuracy": 50.0
+        },
+        "Fries": {
+          "correct": 8,
+          "total": 21,
+          "accuracy": 38.1
+        },
+        "Grape": {
+          "correct": 9,
+          "total": 21,
+          "accuracy": 42.86
+        },
+        "Guava": {
+          "correct": 8,
+          "total": 21,
+          "accuracy": 38.1
+        },
+        "Kyar San": {
+          "correct": 6,
+          "total": 21,
+          "accuracy": 28.57
+        },
+        "Lamb": {
+          "correct": 7,
+          "total": 21,
+          "accuracy": 33.33
+        },
+        "Laphet Thokel": {
+          "correct": 6,
+          "total": 6,
+          "accuracy": 100.0
+        },
+        "Lettuce": {
+          "correct": 11,
+          "total": 14,
+          "accuracy": 78.57
+        },
+        "Mango": {
+          "correct": 11,
+          "total": 21,
+          "accuracy": 52.38
+        },
+        "Milk": {
+          "correct": 12,
+          "total": 14,
+          "accuracy": 85.71
+        },
+        "Mohinga": {
+          "correct": 70,
+          "total": 70,
+          "accuracy": 100.0
+        },
+        "Mushroom": {
+          "correct": 6,
+          "total": 21,
+          "accuracy": 28.57
+        },
+        "Noodles": {
+          "correct": 6,
+          "total": 21,
+          "accuracy": 28.57
+        },
+        "Ohn No Khao Swe": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 100.0
+        },
+        "Onion": {
+          "correct": 8,
+          "total": 21,
+          "accuracy": 38.1
+        },
+        "Orange": {
+          "correct": 8,
+          "total": 21,
+          "accuracy": 38.1
+        },
+        "Papaya": {
+          "correct": 3,
+          "total": 21,
+          "accuracy": 14.29
+        },
+        "Pasta": {
+          "correct": 11,
+          "total": 14,
+          "accuracy": 78.57
+        },
+        "Pineapple": {
+          "correct": 14,
+          "total": 21,
+          "accuracy": 66.67
+        },
+        "Pizza": {
+          "correct": 18,
+          "total": 21,
+          "accuracy": 85.71
+        },
+        "Pork": {
+          "correct": 13,
+          "total": 21,
+          "accuracy": 61.9
+        },
+        "Potato": {
+          "correct": 11,
+          "total": 14,
+          "accuracy": 78.57
+        },
+        "Rice": {
+          "correct": 8,
+          "total": 14,
+          "accuracy": 57.14
+        },
+        "Salad": {
+          "correct": 1,
+          "total": 21,
+          "accuracy": 4.76
+        },
+        "Salmon": {
+          "correct": 8,
+          "total": 14,
+          "accuracy": 57.14
+        },
+        "Sausage": {
+          "correct": 8,
+          "total": 21,
+          "accuracy": 38.1
+        },
+        "Shrimp": {
+          "correct": 13,
+          "total": 14,
+          "accuracy": 92.86
+        },
+        "Spinach": {
+          "correct": 2,
+          "total": 21,
+          "accuracy": 9.52
+        },
+        "Squid": {
+          "correct": 10,
+          "total": 21,
+          "accuracy": 47.62
+        },
+        "Strawberry": {
+          "correct": 9,
+          "total": 21,
+          "accuracy": 42.86
+        },
+        "Tofu": {
+          "correct": 16,
+          "total": 21,
+          "accuracy": 76.19
+        },
+        "Tomato": {
+          "correct": 14,
+          "total": 14,
+          "accuracy": 100.0
+        },
+        "Tuna": {
+          "correct": 15,
+          "total": 21,
+          "accuracy": 71.43
+        },
+        "Watermelon": {
+          "correct": 19,
+          "total": 21,
+          "accuracy": 90.48
+        },
+        "Yogurt": {
+          "correct": 9,
+          "total": 21,
+          "accuracy": 42.86
+        }
+      }
+    },
+    "prepare": {
+      "accuracy_percent": 53.0,
+      "correct": 159,
+      "total": 300,
+      "per_class": {
+        "Apple": {
+          "correct": 6,
+          "total": 6,
+          "accuracy": 100.0
+        },
+        "Avocado": {
+          "correct": 4,
+          "total": 6,
+          "accuracy": 66.67
+        },
+        "Banana": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 100.0
+        },
+        "Beef": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 100.0
+        },
+        "Bread": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 75.0
+        },
+        "Broccoli": {
+          "correct": 3,
+          "total": 6,
+          "accuracy": 50.0
+        },
+        "Burger": {
+          "correct": 0,
+          "total": 6,
+          "accuracy": 0.0
+        },
+        "Butter": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 33.33
+        },
+        "Cabbage": {
+          "correct": 6,
+          "total": 6,
+          "accuracy": 100.0
+        },
+        "Carrot": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 33.33
+        },
+        "Cheese": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 100.0
+        },
+        "Chicken": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 50.0
+        },
+        "Chocolate": {
+          "correct": 0,
+          "total": 6,
+          "accuracy": 0.0
+        },
+        "Coconut": {
+          "correct": 1,
+          "total": 6,
+          "accuracy": 16.67
+        },
+        "Corn": {
+          "correct": 4,
+          "total": 6,
+          "accuracy": 66.67
+        },
+        "Crab": {
+          "correct": 5,
+          "total": 6,
+          "accuracy": 83.33
+        },
+        "Cucumber": {
+          "correct": 1,
+          "total": 6,
+          "accuracy": 16.67
+        },
+        "Curry": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 33.33
+        },
+        "Duck": {
+          "correct": 3,
+          "total": 6,
+          "accuracy": 50.0
+        },
+        "Eggs": {
+          "correct": 1,
+          "total": 4,
+          "accuracy": 25.0
+        },
+        "Fries": {
+          "correct": 4,
+          "total": 6,
+          "accuracy": 66.67
+        },
+        "Grape": {
+          "correct": 1,
+          "total": 6,
+          "accuracy": 16.67
+        },
+        "Guava": {
+          "correct": 1,
+          "total": 6,
+          "accuracy": 16.67
+        },
+        "Kyar San": {
+          "correct": 1,
+          "total": 6,
+          "accuracy": 16.67
+        },
+        "Lamb": {
+          "correct": 0,
+          "total": 6,
+          "accuracy": 0.0
+        },
+        "Laphet Thokel": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 100.0
+        },
+        "Lettuce": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 75.0
+        },
+        "Mango": {
+          "correct": 6,
+          "total": 6,
+          "accuracy": 100.0
+        },
+        "Milk": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 75.0
+        },
+        "Mohinga": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 100.0
+        },
+        "Mushroom": {
+          "correct": 1,
+          "total": 6,
+          "accuracy": 16.67
+        },
+        "Noodles": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 33.33
+        },
+        "Ohn No Khao Swe": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 100.0
+        },
+        "Onion": {
+          "correct": 1,
+          "total": 6,
+          "accuracy": 16.67
+        },
+        "Orange": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 33.33
+        },
+        "Papaya": {
+          "correct": 1,
+          "total": 6,
+          "accuracy": 16.67
+        },
+        "Pasta": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 75.0
+        },
+        "Pineapple": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 33.33
+        },
+        "Pizza": {
+          "correct": 5,
+          "total": 6,
+          "accuracy": 83.33
+        },
+        "Pork": {
+          "correct": 3,
+          "total": 6,
+          "accuracy": 50.0
+        },
+        "Potato": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 50.0
+        },
+        "Rice": {
+          "correct": 1,
+          "total": 4,
+          "accuracy": 25.0
+        },
+        "Salad": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 33.33
+        },
+        "Salmon": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 50.0
+        },
+        "Sausage": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 33.33
+        },
+        "Shrimp": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 50.0
+        },
+        "Spinach": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 33.33
+        },
+        "Squid": {
+          "correct": 4,
+          "total": 6,
+          "accuracy": 66.67
+        },
+        "Strawberry": {
+          "correct": 3,
+          "total": 6,
+          "accuracy": 50.0
+        },
+        "Tofu": {
+          "correct": 4,
+          "total": 6,
+          "accuracy": 66.67
+        },
+        "Tomato": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 100.0
+        },
+        "Tuna": {
+          "correct": 5,
+          "total": 6,
+          "accuracy": 83.33
+        },
+        "Watermelon": {
+          "correct": 6,
+          "total": 6,
+          "accuracy": 100.0
+        },
+        "Yogurt": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 33.33
+        }
+      }
+    },
+    "unseen": {
+      "accuracy_percent": 49.34,
+      "correct": 75,
+      "total": 152,
+      "per_class": {
+        "Apple": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 100.0
+        },
+        "Avocado": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 100.0
+        },
+        "Banana": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 50.0
+        },
+        "Beef": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 100.0
+        },
+        "Bread": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 100.0
+        },
+        "Broccoli": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Burger": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Butter": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Cabbage": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 66.67
+        },
+        "Carrot": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Cheese": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 100.0
+        },
+        "Chicken": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 100.0
+        },
+        "Chocolate": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Coconut": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Corn": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 100.0
+        },
+        "Crab": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 66.67
+        },
+        "Cucumber": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Curry": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Duck": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Eggs": {
+          "correct": 0,
+          "total": 2,
+          "accuracy": 0.0
+        },
+        "Fries": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Grape": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Guava": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Kyar San": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Lamb": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Laphet Thokel": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 100.0
+        },
+        "Lettuce": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 100.0
+        },
+        "Mango": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Milk": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 100.0
+        },
+        "Mohinga": {
+          "correct": 10,
+          "total": 10,
+          "accuracy": 100.0
+        },
+        "Mushroom": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Noodles": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Ohn No Khao Swe": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 100.0
+        },
+        "Onion": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Orange": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Papaya": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Pasta": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 50.0
+        },
+        "Pineapple": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Pizza": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 100.0
+        },
+        "Pork": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 100.0
+        },
+        "Potato": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 50.0
+        },
+        "Rice": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 50.0
+        },
+        "Salad": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Salmon": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 50.0
+        },
+        "Sausage": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        },
+        "Shrimp": {
+          "correct": 0,
+          "total": 2,
+          "accuracy": 0.0
+        },
+        "Spinach": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Squid": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "Strawberry": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 100.0
+        },
+        "Tofu": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 66.67
+        },
+        "Tomato": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 100.0
+        },
+        "Tuna": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 100.0
+        },
+        "Watermelon": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 66.67
+        },
+        "Yogurt": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 33.33
+        }
+      }
+    }
+  },
+  "train_details_sample": [
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9518,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9998,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9929,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9991,
+      "correct": true,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9979,
+      "correct": true,
+      "file": "0004.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9961,
+      "correct": true,
+      "file": "0005.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9998,
+      "correct": true,
+      "file": "0006.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9996,
+      "correct": true,
+      "file": "0007.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9937,
+      "correct": true,
+      "file": "0008.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9996,
+      "correct": true,
+      "file": "0009.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9992,
+      "correct": true,
+      "file": "0010.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9998,
+      "correct": true,
+      "file": "0011.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9995,
+      "correct": true,
+      "file": "0012.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9962,
+      "correct": true,
+      "file": "0013.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9974,
+      "correct": true,
+      "file": "0014.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9997,
+      "correct": true,
+      "file": "0015.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9976,
+      "correct": true,
+      "file": "0016.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9998,
+      "correct": true,
+      "file": "0017.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9997,
+      "correct": true,
+      "file": "0018.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9996,
+      "correct": true,
+      "file": "0019.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9939,
+      "correct": true,
+      "file": "0020.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9943,
+      "correct": true,
+      "file": "0021.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.9584,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Pork",
+      "confidence": 0.2839,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.3757,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.7587,
+      "correct": true,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.255,
+      "correct": true,
+      "file": "0004.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Broccoli",
+      "confidence": 0.4389,
+      "correct": false,
+      "file": "0005.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.7572,
+      "correct": true,
+      "file": "0006.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.6471,
+      "correct": true,
+      "file": "0007.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Tomato",
+      "confidence": 0.4605,
+      "correct": false,
+      "file": "0008.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Cabbage",
+      "confidence": 0.9314,
+      "correct": false,
+      "file": "0009.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.5632,
+      "correct": true,
+      "file": "0010.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Curry",
+      "confidence": 0.1113,
+      "correct": false,
+      "file": "0011.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Tuna",
+      "confidence": 0.2823,
+      "correct": false,
+      "file": "0012.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Lettuce",
+      "confidence": 0.7744,
+      "correct": false,
+      "file": "0013.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Cabbage",
+      "confidence": 0.2912,
+      "correct": false,
+      "file": "0014.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.7047,
+      "correct": true,
+      "file": "0015.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.9626,
+      "correct": true,
+      "file": "0016.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Cabbage",
+      "confidence": 0.4005,
+      "correct": false,
+      "file": "0017.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.799,
+      "correct": true,
+      "file": "0018.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Cucumber",
+      "confidence": 0.1517,
+      "correct": false,
+      "file": "0019.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.3639,
+      "correct": true,
+      "file": "0020.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.9687,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.1943,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Banana",
+      "pred": "Pasta",
+      "confidence": 0.4148,
+      "correct": false,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.3495,
+      "correct": true,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.9249,
+      "correct": true,
+      "file": "0004.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.8282,
+      "correct": true,
+      "file": "0005.jpg"
+    },
+    {
+      "split_folder": "train",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.3385,
+      "correct": true,
+      "file": "0006.jpg"
+    }
+  ],
+  "prepare_details_sample": [
+    {
+      "split_folder": "prepare",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9889,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9998,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9998,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9986,
+      "correct": true,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9993,
+      "correct": true,
+      "file": "0004.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9963,
+      "correct": true,
+      "file": "0005.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.6602,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.9664,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Avocado",
+      "pred": "Curry",
+      "confidence": 0.2278,
+      "correct": false,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Avocado",
+      "pred": "Cabbage",
+      "confidence": 0.369,
+      "correct": false,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.8987,
+      "correct": true,
+      "file": "0004.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.6722,
+      "correct": true,
+      "file": "0005.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.6763,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.5678,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.2396,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.9481,
+      "correct": true,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Beef",
+      "pred": "Beef",
+      "confidence": 0.8841,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Beef",
+      "pred": "Beef",
+      "confidence": 0.9531,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Beef",
+      "pred": "Beef",
+      "confidence": 0.7207,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Beef",
+      "pred": "Beef",
+      "confidence": 0.9269,
+      "correct": true,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Bread",
+      "pred": "Bread",
+      "confidence": 0.6648,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Bread",
+      "pred": "Bread",
+      "confidence": 0.6374,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Bread",
+      "pred": "Bread",
+      "confidence": 0.8203,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Bread",
+      "pred": "Lettuce",
+      "confidence": 0.3941,
+      "correct": false,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Broccoli",
+      "pred": "Broccoli",
+      "confidence": 0.9159,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Broccoli",
+      "pred": "Burger",
+      "confidence": 0.3492,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Broccoli",
+      "pred": "Broccoli",
+      "confidence": 0.6364,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Broccoli",
+      "pred": "Tuna",
+      "confidence": 0.2756,
+      "correct": false,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Broccoli",
+      "pred": "Broccoli",
+      "confidence": 0.392,
+      "correct": true,
+      "file": "0004.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Broccoli",
+      "pred": "Duck",
+      "confidence": 0.3042,
+      "correct": false,
+      "file": "0005.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Burger",
+      "pred": "Cabbage",
+      "confidence": 0.4029,
+      "correct": false,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Burger",
+      "pred": "Tuna",
+      "confidence": 0.3274,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Burger",
+      "pred": "Tuna",
+      "confidence": 0.6782,
+      "correct": false,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Burger",
+      "pred": "Tuna",
+      "confidence": 0.4362,
+      "correct": false,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Burger",
+      "pred": "Tuna",
+      "confidence": 0.5737,
+      "correct": false,
+      "file": "0004.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Burger",
+      "pred": "Tuna",
+      "confidence": 0.2754,
+      "correct": false,
+      "file": "0005.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Butter",
+      "pred": "Butter",
+      "confidence": 0.7167,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Butter",
+      "pred": "Pork",
+      "confidence": 0.3302,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Butter",
+      "pred": "Pork",
+      "confidence": 0.7337,
+      "correct": false,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Butter",
+      "pred": "Butter",
+      "confidence": 0.3149,
+      "correct": true,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Butter",
+      "pred": "Corn",
+      "confidence": 0.4632,
+      "correct": false,
+      "file": "0004.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Butter",
+      "pred": "Noodles",
+      "confidence": 0.2679,
+      "correct": false,
+      "file": "0005.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Cabbage",
+      "pred": "Cabbage",
+      "confidence": 0.6921,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Cabbage",
+      "pred": "Cabbage",
+      "confidence": 0.3145,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Cabbage",
+      "pred": "Cabbage",
+      "confidence": 0.169,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Cabbage",
+      "pred": "Cabbage",
+      "confidence": 0.7561,
+      "correct": true,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Cabbage",
+      "pred": "Cabbage",
+      "confidence": 0.4327,
+      "correct": true,
+      "file": "0004.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Cabbage",
+      "pred": "Cabbage",
+      "confidence": 0.5811,
+      "correct": true,
+      "file": "0005.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Carrot",
+      "pred": "Carrot",
+      "confidence": 0.7027,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "prepare",
+      "true": "Carrot",
+      "pred": "Orange",
+      "confidence": 0.2639,
+      "correct": false,
+      "file": "0001.jpg"
+    }
+  ],
+  "unseen_details_sample": [
+    {
+      "split_folder": "unseen",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9977,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9286,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9995,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Apple",
+      "pred": "Apple",
+      "confidence": 0.9995,
+      "correct": true,
+      "file": "0003.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.4015,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.436,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Avocado",
+      "pred": "Avocado",
+      "confidence": 0.3218,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Banana",
+      "pred": "Banana",
+      "confidence": 0.9088,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Banana",
+      "pred": "Cheese",
+      "confidence": 0.7307,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Beef",
+      "pred": "Beef",
+      "confidence": 0.2419,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Beef",
+      "pred": "Beef",
+      "confidence": 0.5801,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Bread",
+      "pred": "Bread",
+      "confidence": 0.7009,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Bread",
+      "pred": "Bread",
+      "confidence": 0.7199,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Broccoli",
+      "pred": "Cabbage",
+      "confidence": 0.7071,
+      "correct": false,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Broccoli",
+      "pred": "Tuna",
+      "confidence": 0.1219,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Broccoli",
+      "pred": "Broccoli",
+      "confidence": 0.3671,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Burger",
+      "pred": "Tuna",
+      "confidence": 0.3732,
+      "correct": false,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Burger",
+      "pred": "Fries",
+      "confidence": 0.218,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Burger",
+      "pred": "Bread",
+      "confidence": 0.2929,
+      "correct": false,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Butter",
+      "pred": "Butter",
+      "confidence": 0.7507,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Butter",
+      "pred": "Bread",
+      "confidence": 0.2055,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Butter",
+      "pred": "Noodles",
+      "confidence": 0.2457,
+      "correct": false,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Cabbage",
+      "pred": "Onion",
+      "confidence": 0.3731,
+      "correct": false,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Cabbage",
+      "pred": "Cabbage",
+      "confidence": 0.7372,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Cabbage",
+      "pred": "Cabbage",
+      "confidence": 0.7637,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Carrot",
+      "pred": "Mango",
+      "confidence": 0.3805,
+      "correct": false,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Carrot",
+      "pred": "Crab",
+      "confidence": 0.6487,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Carrot",
+      "pred": "Crab",
+      "confidence": 0.3236,
+      "correct": false,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Cheese",
+      "pred": "Cheese",
+      "confidence": 0.5813,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Cheese",
+      "pred": "Cheese",
+      "confidence": 0.9591,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Chicken",
+      "pred": "Chicken",
+      "confidence": 0.3879,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Chicken",
+      "pred": "Chicken",
+      "confidence": 0.3439,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Chocolate",
+      "pred": "Sausage",
+      "confidence": 0.2747,
+      "correct": false,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Chocolate",
+      "pred": "Onion",
+      "confidence": 0.1201,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Chocolate",
+      "pred": "Squid",
+      "confidence": 0.1454,
+      "correct": false,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Coconut",
+      "pred": "Tuna",
+      "confidence": 0.154,
+      "correct": false,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Coconut",
+      "pred": "Lettuce",
+      "confidence": 0.2626,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Coconut",
+      "pred": "Lettuce",
+      "confidence": 0.2733,
+      "correct": false,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Corn",
+      "pred": "Corn",
+      "confidence": 0.4398,
+      "correct": true,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Corn",
+      "pred": "Corn",
+      "confidence": 0.323,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Corn",
+      "pred": "Corn",
+      "confidence": 0.812,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Crab",
+      "pred": "Curry",
+      "confidence": 0.4886,
+      "correct": false,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Crab",
+      "pred": "Crab",
+      "confidence": 0.519,
+      "correct": true,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Crab",
+      "pred": "Crab",
+      "confidence": 0.7603,
+      "correct": true,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Cucumber",
+      "pred": "Avocado",
+      "confidence": 0.2708,
+      "correct": false,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Cucumber",
+      "pred": "Cabbage",
+      "confidence": 0.3284,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Cucumber",
+      "pred": "Lettuce",
+      "confidence": 0.2943,
+      "correct": false,
+      "file": "0002.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Curry",
+      "pred": "Tuna",
+      "confidence": 0.2261,
+      "correct": false,
+      "file": "0000.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Curry",
+      "pred": "Fries",
+      "confidence": 0.261,
+      "correct": false,
+      "file": "0001.jpg"
+    },
+    {
+      "split_folder": "unseen",
+      "true": "Curry",
+      "pred": "Curry",
+      "confidence": 0.6061,
+      "correct": true,
+      "file": "0002.jpg"
+    }
+  ]
+}

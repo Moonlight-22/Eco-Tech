@@ -1,0 +1,15 @@
+image_path,food_name,category,split
+food_images/apple/example.jpg,Apple,Fruit,train
+food_images/chicken/example.jpg,Chicken,Meat,train
+food_images/milk/example.jpg,Milk,Dairy,train
+food_images/rice/example.jpg,Rice,Grains,train
+food_images/salmon/example.jpg,Salmon,Seafood,train
+food_images/broccoli/example.jpg,Broccoli,Vegetable,train
+food_images/banana/example.jpg,Banana,Fruit,train
+food_images/beef/example.jpg,Beef,Meat,train
+food_images/cheese/example.jpg,Cheese,Dairy,train
+food_images/wheat/example.jpg,Wheat,Grains,train
+food_images/tuna/example.jpg,Tuna,Seafood,train
+food_images/carrot/example.jpg,Carrot,Vegetable,train
+food_images/strawberry/example.jpg,Strawberry,Fruit,train
+food_images/Laphet Thokel/example.jpg,Laphet Thoke,sarlad,train
